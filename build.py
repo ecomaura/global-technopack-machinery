@@ -1,83 +1,114 @@
-"""Builds the site into docs/. Edit products.json, then run: python3 build.py"""
-import json, html, pathlib, shutil
-D = json.load(open("products.json", encoding="utf-8"))
-OUT = pathlib.Path("docs"); shutil.rmtree(OUT, ignore_errors=True); (OUT/"machines").mkdir(parents=True)
-shutil.copy("style.css", OUT); shutil.copy("site.js", OUT)
-e = html.escape
-TEL, WA = "+91 79772 32678", "https://wa.me/917977232678"
+"""Builds the site into docs/. Edit products.json or add photos to images/, then run: python3 build.py"""
+import json, html, pathlib, shutil, hashlib, re
+D = json.load(open("products.json", encoding="utf-8")); e = html.escape
+OUT = pathlib.Path("docs"); shutil.rmtree(OUT, ignore_errors=True); (OUT/"products").mkdir(parents=True)
+for f in ("style.css","site.js"): shutil.copy(f, OUT)
+shutil.copytree("images", OUT/"images")
+V = hashlib.md5(b"".join(p.read_bytes() for p in [pathlib.Path("style.css"),pathlib.Path("site.js"),*sorted(pathlib.Path("images").iterdir())])).hexdigest()[:8]
+TEL, TELH = "+91 79772 32678", "+917977232678"
 ADDR = "Unit No. 3 (Ground Floor) & 205 (2nd Floor), Shiv Shakti Industrial Premises, Sitaram Mill Compound, J R Boricha Marg, Lower Parel, Mumbai 400011"
-RANGES = {r["id"]: r for r in D["ranges"]}
+R = {r["id"]: r for r in D["ranges"]}; P = D["products"]
 
-def art(k):
-    d={"coding":'<rect x="70" y="20" width="100" height="42" rx="6"/><path d="M95 62h50l-8 16h-34zM170 34h34V8"/><rect x="50" y="92" width="100" height="46"/><path class="hi" d="M66 112h4m10 0h4m10 0h4m10 0h4m10 0h4m10 0h4"/><path d="M14 138h212"/><circle cx="30" cy="150" r="10"/><circle cx="210" cy="150" r="10"/>',
-    "mixing":'<path d="M120 12l48 46v26l-48 46-48-46V58zM72 58h96M72 84h96"/><path class="hi" d="M28 71h44m96 0h44"/><path d="M36 71L24 154h34L48 71M192 71l-10 83h34l-12-83M14 154h212"/>',
-    "filling":'<path d="M40 16h160v24H40zM80 40v24m80-24v24M22 40v102M14 142h212"/><path class="hi" d="M80 68v16m80-16v16"/><path d="M68 84h24v12l10 12v34H58v-34l10-12zM148 84h24v12l10 12v34h-44v-34l10-12z"/><path class="hi" d="M58 118h44m36 8h44"/>',
-    "filtration":'<path d="M22 36h20v90H22zM198 36h20v90h-20zM42 58h156M32 126v28m176-28v28M14 154h212"/><path d="M58 40v84m18-84v84m18-84v84m18-84v84m18-84v84m18-84v84m18-84v84"/><path class="hi" d="M218 81h16M120 124v18h24"/>'}
-    return f'<svg class="art" viewBox="0 0 240 166" aria-hidden="true">{d[k]}</svg>'
+def icon(n, c="i"):
+    s = pathlib.Path(f"icons/{n}.svg").read_text()
+    s = s[s.index("<svg"):]
+    s = re.sub(r'\s(class|width|height|role)="[^"]*"', "", s.split(">",1)[0]) + ">" + s.split(">",1)[1]
+    if n == "whatsapp": s = s.replace("<svg", '<svg fill="currentColor"', 1)
+    return s.replace("<svg", f'<svg class="{c}" aria-hidden="true"', 1)
+def wa(text): return "https://wa.me/917977232678?text=" + e(__import__("urllib.parse").parse.quote(text))
+def ph(name, up, key):
+    """Real photo if images/<key>.jpg|png|webp exists, else a placeholder."""
+    for x in ("jpg","png","webp"):
+        if pathlib.Path(f"images/{key}.{x}").exists():
+            return f'<div class="ph"><img src="{up}images/{key}.{x}?v={V}" alt="{e(name)}" loading="lazy"></div>'
+    return f'<div class="ph">{icon("image")}<span>{e(name)}</span></div>'
+def head(tag, title, text=""):
+    return f'<div class="head rv"><span class="tag">{tag}</span><h2>{title}</h2>{f"<p>{text}</p>" if text else ""}</div>'
+def btn(href, label, kind=""): return f'<a class="btn {kind}" href="{href}">{label}{icon("arrow-right")}</a>'
 
 def page(path, title, desc, body):
-    up = "../" * path.count("/")
-    nav = "".join(f'<a href="{up}{h}"{" aria-current=page" if h==path else ""}>{t}</a>' for h,t in
-                  [("machines.html","Machines"),("about.html","About"),("contact.html","Contact")])
-    (OUT/path).write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>
+    up = "../" * path.count("/"); cur = path.split("/")[0]
+    link = lambda h,t: f'<a href="{up}{h}?v={V}"{" aria-current=page" if cur==h or h.startswith(cur+".") else ""}>{t}</a>'
+    drop = "".join(f'<a href="{up}products.html?v={V}#{r["id"]}">{e(r["name"])}</a>' for r in D["ranges"]) + link("services.html","Services")
+    logo = f'<a class="logo" href="{up}index.html?v={V}"><img src="{up}images/logo.png?v={V}" alt="Trumark Packaging Solutions LLP" width="681" height="168"></a>'
+    s = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Doto:wght@800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}style.css"></head><body>
-<header><a class="brand" href="{up}index.html">Trumark</a><nav>{nav}</nav></header>
-<main>{body}</main>
-<footer><p><b>Trumark Packaging Solutions LLP</b><br>{e(ADDR)}</p>
-<p><a href="tel:+917977232678">{TEL}</a><br><a href="{WA}">WhatsApp us</a></p></footer>
-<script src="{up}site.js"></script></body></html>''', encoding="utf-8")
+<link rel="icon" href="{up}images/logo.png?v={V}">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}style.css?v={V}"></head><body>
+<div class="top"><div class="wrap"><span>{icon("map-pin")}Mumbai, India</span><span class="wide">Welcome to Trumark Packaging Solutions LLP</span><a href="tel:{TELH}">{icon("phone")}{TEL}</a></div></div>
+<header><div class="wrap">{logo}
+<nav id="nav">{link("index.html","Home")}<div class="dd"><span class="ddh">{link("products.html","Products &amp; Services")}<button class="ddb" aria-label="Show product ranges" aria-expanded="false">{icon("chevron-down")}</button></span><div class="menu">{drop}</div></div>{link("industries.html","Industries")}{link("about.html","About Us")}{link("gallery.html","Gallery")}{link("contact.html","Contact Us")}</nav>
+<a class="round" href="{up}products.html?v={V}#search" aria-label="Search products">{icon("search")}</a>
+{btn(up+"contact.html?v="+V,"Get in Touch","cta")}
+<button class="round burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">{icon("menu")}</button></div></header>
+<main>{body}
+<section class="band"><div class="wrap split rv"><div><h2>Need a machine for your line?</h2><p>Tell us your product, container and output.</p></div><div class="actions"><a class="btn wa" href="{wa("Hi Trumark, I need a machine for my line.")}" target="_blank" rel="noopener">{icon("whatsapp")}Chat on WhatsApp</a><a class="btn light" href="tel:{TELH}">{icon("phone")}Call us</a></div></div></section></main>
+<footer><div class="wrap cols"><div><span class="chip">{logo}</span><p>Packaging, filling, coding and pharma machinery.</p></div>
+<div><h3>Pages</h3>{link("index.html","Home")}{link("about.html","About Us")}{link("services.html","Services")}{link("industries.html","Industries")}{link("gallery.html","Gallery")}{link("faq.html","FAQ")}{link("contact.html","Contact Us")}</div>
+<div><h3>Products</h3>{drop}</div>
+<div><h3>Reach us</h3><p>{icon("map-pin")} {e(ADDR)}</p><a href="tel:{TELH}">{icon("phone")} {TEL}</a></div></div>
+<p class="wrap copy">&copy; 2026 Trumark Packaging Solutions LLP</p></footer>
+<a class="float" href="{wa("Hi Trumark, I have an enquiry.")}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{icon("whatsapp")}</a>
+<script src="{up}site.js?v={V}"></script></body></html>'''
+    (OUT/path).write_text(s, encoding="utf-8")
 
-def rows(items, up=""):
-    return '<ul class="rows">' + "".join(
-      f'<li data-range="{p["range"]}"><a href="{up}machines/{p["id"]}.html">{art(p["range"])}<h3>{e(p["name"])}</h3><p>{e(p["text"])}</p><span>{e(RANGES[p["range"]]["name"])}</span></a></li>'
-      for p in items) + "</ul>"
+def card(p, up=""):
+    return f'<article class="card rv" data-range="{p["range"]}"><a href="{up}products/{p["id"]}.html?v={V}">{ph(p["name"],up,p["id"])}<div class="cb"><h3>{e(p["name"])}</h3><p>{e(p["text"])}</p><span class="more">View details{icon("arrow-right")}</span></div></a></article>'
+def cards(items, up=""): return f'<div class="grid">{"".join(card(p,up) for p in items)}</div>'
+def sec(inner, cls=""): return f'<section class="{cls}"><div class="wrap">{inner}</div></section>'
+def tiles(items): return '<div class="grid four">' + "".join(f'<div class="tile rv">{icon(i,"big")}<h3>{e(t)}</h3><p>{e(x)}</p></div>' for i,t,x in items) + "</div>"
+def banner(tag,title,text): return f'<section class="banner"><div class="wrap"><span class="tag">{tag}</span><h1>{title}</h1><p>{text}</p></div></section>'
 
-ranges = "".join(f'<a href="machines.html#{r["id"]}">{art(r["id"])}<h3>{e(r["name"])}</h3><p>{e(r["text"])}</p></a>' for r in D["ranges"])
+IND_ICONS = ["pill","utensils","flask-conical","sparkles","package","milk"]
+inds = tiles([(IND_ICONS[i],a,b) for i,(a,b) in enumerate(D["industries"])]).replace("four","")
+steps = tiles([("clipboard-list","1. Share requirement","Product, container and output."),("search","2. Recommendation","We suggest the model that fits."),("wrench","3. Build and check","Prepared to specification."),("truck","4. Dispatch and support","Delivery and help getting started.")])
+services = tiles([("cog","Machine supply","Coding, mixing, filling, sealing, filtration and labelling."),("wrench","Custom builds","Machines adapted to your application."),("clipboard-list","Model selection","Help matching a model to your output."),("headphones","Operating support","Guidance on getting started.")])
+why = tiles([("layers","Wide range","Several machine types from one supplier."),("cog","Built to requirement","Customised machines can be made."),("check","Manual to automatic","Choose the level your line needs."),("shield-check","Stainless contact parts","On our blenders, with SS316 on request.")])
+FAQ = [("What machines do you offer?","Coding and printing, mixing and homogenizing, filling and sealing, filtration and labelling machines."),("Can a machine be customised?","Yes. Share your requirement and we can discuss it."),("How do I get a quote?","Send your product, container and output on WhatsApp or call us."),("Where are you located?","Lower Parel, Mumbai.")]
+faq = '<div class="faq">' + "".join(f'<details class="rv"><summary>{q}{icon("chevron-down")}</summary><p>{a}</p></details>' for q,a in FAQ) + "</div>"
+gallery = lambda items: '<div class="grid gal">' + "".join(f'<figure class="rv">{ph(p["name"],"","gallery-"+p["id"])}<figcaption>{e(p["name"])}</figcaption></figure>' for p in items) + "</div>"
+opts = "".join(f'<option data-id="{p["id"]}">{e(p["name"])}</option>' for p in P)
+form = f'''<form class="form rv" data-wa><label>Your name<input name="Name" required autocomplete="name"></label>
+<label>Company<input name="Company" autocomplete="organization"></label>
+<label class="full">Machine<select name="Machine" id="machine"><option>Not sure yet</option>{opts}</select></label>
+<label class="full">Product, container and output<textarea name="Requirement" rows="4"></textarea></label>
+<button class="btn wa full">{icon("whatsapp")}Send on WhatsApp</button></form>'''
 
-page("index.html","Trumark | Packaging and pharma machinery, Mumbai",
- "Batch coding, mixing, filling, sealing, filtration and labelling machines from Lower Parel, Mumbai.", f'''
-<section class="hero"><div><h1>Machines that fill, seal and code what you make</h1>
-<p>Built for pharma, food, chemical and cosmetic manufacturers. Based in Mumbai since 1985.</p>
-<p><a class="btn" href="machines.html">See all machines</a> <a class="btn ghost" href="contact.html">Ask for a quote</a></p></div>
-<div class="coder"><div class="carton" aria-live="polite"><div class="head"></div>
-<dl><dt>B. No.</dt><dd id="o-b">TM2612</dd><dt>Mfg.</dt><dd id="o-m">12/2026</dd><dt>MRP ₹</dt><dd id="o-p">149.00</dd></dl></div>
-<fieldset><legend>Try your own batch code</legend>
-<label>Batch <input id="i-b" maxlength="10" value="TM2612"></label>
-<label>Mfg. <input id="i-m" maxlength="7" value="12/2026"></label>
-<label>MRP <input id="i-p" maxlength="8" value="149.00" inputmode="decimal"></label></fieldset>
-<p><a href="machines/batch-printing.html">See the batch printing machine</a></p></div></section>
-<section><h2>Four ranges, one supplier</h2><div class="ranges">{ranges}</div></section>
-<section><h2>Industries we build for</h2><div class="ind">{"".join(f"<div><h3>{e(a)}</h3><p>{e(b)}</p></div>" for a,b in D["industries"])}</div></section>
-<section><h2>How an order works</h2><ol class="steps">
-<li><b>Share your requirement</b> Product, container and output.</li><li><b>Get a recommendation</b> We suggest the model that fits.</li>
-<li><b>Build and check</b> The machine is prepared to specification.</li><li><b>Dispatch and support</b> Delivery and help getting started.</li></ol></section>''')
+feats = "".join(f'<div>{icon(i,"big")}<p><b>{a}</b><br>{b}</p></div>' for i,a,b in [("cog","Since 1985","in Mumbai"),("layers","Custom Solutions","for various industries"),("shield-check","Manual to","automatic models"),("headphones","Selection &amp;","operating support")])
+slides = "".join(f'<a class="card" href="products.html?v={V}#{r["id"]}">{ph(r["name"],"","range-"+r["id"])}<div class="cb"><h3>{e(r["name"])}</h3><span class="more">{sum(p["range"]==r["id"] for p in P)} products{icon("arrow-right")}</span></div></a>' for r in D["ranges"])
+page("index.html","Trumark Packaging Solutions LLP | Packaging machinery, Mumbai","Packaging machinery for pharma, food, cosmetics and allied industries.",
+f'''<section class="hero" style="--bg:url('images/hero-bg.svg?v={V}')"><div class="wrap"><div class="copyblock"><span class="tag">Packaging machinery solutions</span>
+<h1>Complete Packaging Solutions for Your Business</h1><p>Packaging and process machinery for pharmaceuticals, food, cosmetics and allied industries.</p>
+<div class="actions">{btn("products.html?v="+V,"Explore Products")}<a class="btn ghost" href="contact.html?v={V}">Request a Quote</a></div></div></div></section>
+<div class="feats"><div class="wrap">{feats}</div></div>
+{sec(head("Our products","Our Product Range","Packaging and process machinery for efficient, accurate production.")+f'<div class="carousel"><button class="round prev" aria-label="Previous">{icon("chevron-left")}</button><div class="track">{slides}</div><button class="round next" aria-label="Next">{icon("chevron-right")}</button></div>',"soft")}
+{sec(head("Industries","Industries We Serve","Machinery for diverse industries and applications.")+inds,"dark")}
+{sec(head("Featured","Popular Machines")+cards([P[2],P[5],P[6]]))}
+{sec(head("Why Trumark","Why Choose Us")+why,"soft")}
+{sec(f'<div class="split rv">{ph("Workshop photo","","workshop")}<div><span class="tag">About us</span><h2>Packaging machinery from Mumbai</h2><p>Trumark is a manufacturer and exporter based in Lower Parel, supplying pharma, food, chemical and cosmetic manufacturers since 1985.</p>{btn("about.html?v="+V,"More about us")}</div></div>')}
+{sec(head("Process","How We Work")+steps,"soft")}
+{sec(head("Services","What We Do")+services)}
+{sec(head("Gallery","Machines in Focus")+gallery(P[:6])+f'<p class="center">{btn("gallery.html?v="+V,"See the gallery")}</p>',"soft")}
+{sec(head("FAQ","Common Questions")+faq)}
+{sec(head("Enquiry","Request a Quote")+form,"soft")}''')
 
 chips = '<button data-f="" aria-pressed="true">All</button>' + "".join(f'<button data-f="{r["id"]}" aria-pressed="false">{e(r["name"])}</button>' for r in D["ranges"])
-page("machines.html","Machines | Trumark","Every Trumark machine, by range.",
- f'<section><h1>Machines</h1><div class="chips">{chips}</div>{rows(D["products"])}</section>')
-
-for p in D["products"]:
-    spec = ("<h2>Specifications</h2><table>" + "".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a,b in p["specs"]) + "</table>") if p["specs"] else "<p>Ask us for the specification sheet for your output and container.</p>"
-    rel = [q for q in D["products"] if q["range"]==p["range"] and q!=p]
-    page(f'machines/{p["id"]}.html', f'{p["name"]} | Trumark', p["text"], f'''
-<section class="hero"><div><h1>{e(p["name"])}</h1><p class="lead">{e(p["text"])}</p><p><a class="btn" href="../contact.html?machine={p["id"]}">Ask for a quote</a></p></div><div class="plate">{art(p["range"])}<small>Illustration of the machine type</small></div></section>
-<section>{spec}</section>
-<section><h2>Also in {e(RANGES[p["range"]]["name"])}</h2>{rows(rel,"../")}</section>''')
-
-page("about.html","About | Trumark","Trumark Packaging Solutions LLP, Mumbai.", '''
-<section><h1>Packaging machinery from Lower Parel</h1>
-<p class="lead">Trumark Packaging Solutions LLP has supplied pharma, food, chemical and cosmetic manufacturers since 1985, as a manufacturer and exporter based in Mumbai.</p>
-<p>The range covers batch coding, blending, homogenizing, tube and liquid filling, sealing, filter presses and labelling, from manual to automatic models. Custom builds are available, and we help you choose the right model.</p></section>''')
-
-opts = "".join(f'<option value="{p["id"]}">{e(p["name"])}</option>' for p in D["products"])
-page("contact.html","Contact | Trumark","Send Trumark your machine requirement on WhatsApp.", f'''
-<section><h1>Tell us what you need to pack</h1>
-<form id="enq"><label>Your name <input name="n" required></label>
-<label>Machine <select name="p" id="machine"><option value="">Not sure yet</option>{opts}</select></label>
-<label>Product, container and output <textarea name="m" rows="4"></textarea></label>
-<button class="btn">Continue on WhatsApp</button></form>
-<p>Or call <a href="tel:+917977232678">{TEL}</a>.</p></section>''')
-print(len(list(OUT.rglob("*.html"))), "pages built")
+page("products.html","Products | Trumark","All Trumark machines.", banner("Our products","Our Product Range","Filter by range or search by name.")+
+ sec(f'<label class="find">{icon("search")}<input id="q" type="search" placeholder="Search machines" aria-label="Search machines"></label><div class="chips">{chips}</div>{cards(P)}<p id="none" hidden>No machines match. Try another name or choose All.</p>',"soft"))
+for p in P:
+    spec = ('<table>'+"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a,b in p["specs"])+'</table>') if p["specs"] else "<p>Ask us for specifications for your output and container.</p>"
+    page(f'products/{p["id"]}.html', p["name"]+" | Trumark", p["text"],
+     banner(e(R[p["range"]]["name"]), e(p["name"]), e(p["text"]))+
+     sec(f'<div class="split top-a rv">{ph(p["name"],"../",p["id"])}<div><h2>Specifications</h2>{spec}<div class="actions"><a class="btn wa" target="_blank" rel="noopener" href="{wa("Hi Trumark, please quote for: "+p["name"].replace("&amp;","&"))}">{icon("whatsapp")}Quote on WhatsApp</a>{btn("../contact.html?v="+V+"&machine="+p["id"],"Send enquiry","ghost")}</div></div></div>')+
+     sec(head("More","Related Machines")+cards([q for q in P if q["range"]==p["range"] and q!=p],"../"),"soft"))
+page("about.html","About Us | Trumark","About Trumark Packaging Solutions LLP.", banner("About us","Packaging machinery since 1985","Trumark Packaging Solutions LLP, Lower Parel, Mumbai.")+
+ sec(f'<div class="split rv">{ph("Office photo","","office")}<div><h2>Who we are</h2><p>A Mumbai manufacturer and exporter of batch printing and coding machines, blenders, homogenizers, tube and liquid fillers, filter presses, sealing and labelling equipment.</p><p>Tell us what you pack and we help you choose a suitable model.</p></div></div>')+sec(head("Why Trumark","Why Choose Us")+why,"soft"))
+page("services.html","Services | Trumark","Machine supply, customisation and support.", banner("Services","What We Do","From choosing a model to getting it running.")+sec(services)+sec(head("Process","How We Work")+steps,"soft"))
+page("industries.html","Industries | Trumark","Industries Trumark serves.", banner("Industries","Industries We Serve","Machinery for diverse applications.")+sec(inds,"soft"))
+page("gallery.html","Gallery | Trumark","Trumark machine gallery.", banner("Gallery","Machines in Focus","Photos of our machines.")+sec(gallery(P),"soft"))
+page("faq.html","FAQ | Trumark","Common questions.", banner("FAQ","Common Questions","Quick answers before you enquire.")+sec(faq,"soft"))
+page("contact.html","Contact Us | Trumark","Contact Trumark by WhatsApp or phone.", banner("Contact","Get in Touch","Send your requirement on WhatsApp or call us.")+
+ sec(f'<div class="split top-a"><div class="rv"><h2>Reach us</h2><p>{icon("phone")} <a href="tel:{TELH}">{TEL}</a></p><p>{icon("map-pin")} {e(ADDR)}</p><p>{icon("clock")} Message us on WhatsApp any time.</p><p><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shiv+Shakti+Industrial+Premises+Lower+Parel+Mumbai">{icon("map-pin")}Open in Maps</a></p></div>{form}</div>',"soft"))
+print(len(list(OUT.rglob("*.html"))),"pages, version",V)
