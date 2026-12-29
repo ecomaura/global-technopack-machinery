@@ -8,6 +8,13 @@ TEL, WA = "+91 79772 32678", "https://wa.me/917977232678"
 ADDR = "Unit No. 3 (Ground Floor) & 205 (2nd Floor), Shiv Shakti Industrial Premises, Sitaram Mill Compound, J R Boricha Marg, Lower Parel, Mumbai 400011"
 RANGES = {r["id"]: r for r in D["ranges"]}
 
+def art(k):
+    d={"coding":'<rect x="70" y="20" width="100" height="42" rx="6"/><path d="M95 62h50l-8 16h-34zM170 34h34V8"/><rect x="50" y="92" width="100" height="46"/><path class="hi" d="M66 112h4m10 0h4m10 0h4m10 0h4m10 0h4m10 0h4"/><path d="M14 138h212"/><circle cx="30" cy="150" r="10"/><circle cx="210" cy="150" r="10"/>',
+    "mixing":'<path d="M120 12l48 46v26l-48 46-48-46V58zM72 58h96M72 84h96"/><path class="hi" d="M28 71h44m96 0h44"/><path d="M36 71L24 154h34L48 71M192 71l-10 83h34l-12-83M14 154h212"/>',
+    "filling":'<path d="M40 16h160v24H40zM80 40v24m80-24v24M22 40v102M14 142h212"/><path class="hi" d="M80 68v16m80-16v16"/><path d="M68 84h24v12l10 12v34H58v-34l10-12zM148 84h24v12l10 12v34h-44v-34l10-12z"/><path class="hi" d="M58 118h44m36 8h44"/>',
+    "filtration":'<path d="M22 36h20v90H22zM198 36h20v90h-20zM42 58h156M32 126v28m176-28v28M14 154h212"/><path d="M58 40v84m18-84v84m18-84v84m18-84v84m18-84v84m18-84v84m18-84v84"/><path class="hi" d="M218 81h16M120 124v18h24"/>'}
+    return f'<svg class="art" viewBox="0 0 240 166" aria-hidden="true">{d[k]}</svg>'
+
 def page(path, title, desc, body):
     up = "../" * path.count("/")
     nav = "".join(f'<a href="{up}{h}"{" aria-current=page" if h==path else ""}>{t}</a>' for h,t in
@@ -25,10 +32,10 @@ def page(path, title, desc, body):
 
 def rows(items, up=""):
     return '<ul class="rows">' + "".join(
-      f'<li data-range="{p["range"]}"><a href="{up}machines/{p["id"]}.html"><h3>{e(p["name"])}</h3><p>{e(p["text"])}</p><span>{e(RANGES[p["range"]]["name"])}</span></a></li>'
+      f'<li data-range="{p["range"]}"><a href="{up}machines/{p["id"]}.html">{art(p["range"])}<h3>{e(p["name"])}</h3><p>{e(p["text"])}</p><span>{e(RANGES[p["range"]]["name"])}</span></a></li>'
       for p in items) + "</ul>"
 
-ranges = "".join(f'<a href="machines.html#{r["id"]}"><h3>{e(r["name"])}</h3><p>{e(r["text"])}</p></a>' for r in D["ranges"])
+ranges = "".join(f'<a href="machines.html#{r["id"]}">{art(r["id"])}<h3>{e(r["name"])}</h3><p>{e(r["text"])}</p></a>' for r in D["ranges"])
 
 page("index.html","Trumark | Packaging and pharma machinery, Mumbai",
  "Batch coding, mixing, filling, sealing, filtration and labelling machines from Lower Parel, Mumbai.", f'''
@@ -43,7 +50,7 @@ page("index.html","Trumark | Packaging and pharma machinery, Mumbai",
 <label>MRP <input id="i-p" maxlength="8" value="149.00" inputmode="decimal"></label></fieldset>
 <p><a href="machines/batch-printing.html">See the batch printing machine</a></p></div></section>
 <section><h2>Four ranges, one supplier</h2><div class="ranges">{ranges}</div></section>
-<section><h2>Industries we build for</h2><table>{"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a,b in D["industries"])}</table></section>
+<section><h2>Industries we build for</h2><div class="ind">{"".join(f"<div><h3>{e(a)}</h3><p>{e(b)}</p></div>" for a,b in D["industries"])}</div></section>
 <section><h2>How an order works</h2><ol class="steps">
 <li><b>Share your requirement</b> Product, container and output.</li><li><b>Get a recommendation</b> We suggest the model that fits.</li>
 <li><b>Build and check</b> The machine is prepared to specification.</li><li><b>Dispatch and support</b> Delivery and help getting started.</li></ol></section>''')
@@ -56,8 +63,8 @@ for p in D["products"]:
     spec = ("<h2>Specifications</h2><table>" + "".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a,b in p["specs"]) + "</table>") if p["specs"] else "<p>Ask us for the specification sheet for your output and container.</p>"
     rel = [q for q in D["products"] if q["range"]==p["range"] and q!=p]
     page(f'machines/{p["id"]}.html', f'{p["name"]} | Trumark', p["text"], f'''
-<section><h1>{e(p["name"])}</h1><p class="lead">{e(p["text"])}</p>{spec}
-<p><a class="btn" href="../contact.html?machine={p["id"]}">Ask for a quote</a></p></section>
+<section class="hero"><div><h1>{e(p["name"])}</h1><p class="lead">{e(p["text"])}</p><p><a class="btn" href="../contact.html?machine={p["id"]}">Ask for a quote</a></p></div><div class="plate">{art(p["range"])}<small>Illustration of the machine type</small></div></section>
+<section>{spec}</section>
 <section><h2>Also in {e(RANGES[p["range"]]["name"])}</h2>{rows(rel,"../")}</section>''')
 
 page("about.html","About | Trumark","Trumark Packaging Solutions LLP, Mumbai.", '''
