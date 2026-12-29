@@ -1,0 +1,171 @@
+{
+ "ranges": [
+  {
+   "id": "coding",
+   "name": "Coding & Printing",
+   "text": "Batch, date and MRP coding for labels, cartons and pouches."
+  },
+  {
+   "id": "mixing",
+   "name": "Mixing & Homogenizing",
+   "text": "Double cone blenders, homogenizers and industrial stirrers."
+  },
+  {
+   "id": "filling",
+   "name": "Filling & Sealing",
+   "text": "Liquid, paste, tube and capsule filling, plus cap and tube sealing."
+  },
+  {
+   "id": "filtration",
+   "name": "Filtration & Labelling",
+   "text": "Filter presses, labelling and label gumming machines."
+  }
+ ],
+ "products": [
+  {
+   "id": "batch-printing",
+   "range": "coding",
+   "name": "Batch Printing Machine",
+   "text": "Automatic, semi-automatic and manual batch coding.",
+   "specs": []
+  },
+  {
+   "id": "tube-crimp",
+   "range": "coding",
+   "name": "Tube Crimping & Coding Machine",
+   "text": "Closes tubes and codes them in one operation.",
+   "specs": []
+  },
+  {
+   "id": "double-cone",
+   "range": "mixing",
+   "name": "Double Cone Blender",
+   "text": "Homogeneous mixing of dry powders and granules.",
+   "specs": [
+    [
+     "Contact parts",
+     "SS304; SS316 on request"
+    ],
+    [
+     "Capacity",
+     "10 to 500 litres or more"
+    ],
+    [
+     "Fill level",
+     "Two-thirds of cone volume"
+    ],
+    [
+     "Uses",
+     "Pharma, food, chemical, cosmetics"
+    ]
+   ]
+  },
+  {
+   "id": "homogenizer",
+   "range": "mixing",
+   "name": "Industrial Homogenizer",
+   "text": "Pressure and inline homogenizers.",
+   "specs": []
+  },
+  {
+   "id": "v-blender",
+   "range": "mixing",
+   "name": "V Blender & Ribbon Blender",
+   "text": "Blenders for dry and semi-dry materials.",
+   "specs": []
+  },
+  {
+   "id": "liquid-filler",
+   "range": "filling",
+   "name": "Liquid Filling Machine",
+   "text": "Filling of free-flowing liquids in any shape of container.",
+   "specs": [
+    [
+     "Filling range",
+     "5 ml to 1500 ml (with different syringes)"
+    ],
+    [
+     "Speed",
+     "300 to 1500 fills per hour"
+    ],
+    [
+     "Body",
+     "MS, covered with SS sheet"
+    ]
+   ]
+  },
+  {
+   "id": "tube-filler",
+   "range": "filling",
+   "name": "Automatic Tube Filling Machine",
+   "text": "Fills, seals and codes laminate, plastic and aluminium tubes.",
+   "specs": []
+  },
+  {
+   "id": "capsule-filler",
+   "range": "filling",
+   "name": "Capsule Filling Machine",
+   "text": "Manual and semi-automatic capsule filling.",
+   "specs": []
+  },
+  {
+   "id": "cap-sealer",
+   "range": "filling",
+   "name": "Cap Sealing Machine",
+   "text": "ROPP, induction and automatic cap sealing.",
+   "specs": []
+  },
+  {
+   "id": "filter-press",
+   "range": "filtration",
+   "name": "Filter Press",
+   "text": "Heavy duty and zero hold-up models.",
+   "specs": [
+    [
+     "Sizes",
+     "8x6, 14x10 and 18x15"
+    ]
+   ]
+  },
+  {
+   "id": "labelling",
+   "range": "filtration",
+   "name": "Labelling Machine",
+   "text": "Hand operated, semi-automatic and automatic labelling.",
+   "specs": []
+  },
+  {
+   "id": "gumming",
+   "range": "filtration",
+   "name": "Label Gumming Machine",
+   "text": "Applies gum to paper labels before application.",
+   "specs": []
+  }
+ ],
+ "industries": [
+  [
+   "Pharmaceutical",
+   "Capsule filling, blending and coding"
+  ],
+  [
+   "Food & Beverage",
+   "Liquid and paste filling, mixing and sealing"
+  ],
+  [
+   "Chemical",
+   "Blending, stirring and filtration"
+  ],
+  [
+   "Cosmetics",
+   "Tube filling, sealing and labelling"
+  ],
+  [
+   "FMCG",
+   "Batch, date and MRP coding"
+  ],
+  [
+   "Dairy",
+   "Bottle capping and filling"
+  ]
+ ]
+}
