@@ -4,8 +4,6 @@ Put each file in `images/` (.jpg, .png or .webp). A file there overrides the Ind
 
 - [ ] `dz260d-vacuum-packaging-machine.jpg` - DZ260D Vacuum Packaging Machine
 - [ ] `vacuum-packaging-machine-dz-260.jpg` - Vacuum Packaging Machine DZ-260
-- [ ] `handy-capper-machine.jpg` - Handy Capper Machine
-- [ ] `semi-auto-lug-capping-machine.jpg` - Semi Auto Lug Capping Machine
 - [ ] `handheld-induction-sealer.jpg` - Handheld Induction Sealer
 - [ ] `packaging-machines-repair-service.jpg` - Packaging Machines Repair Service
 - [ ] `hydraulic-hand-pallet-truck-hpt.jpg` - Hydraulic Hand Pallet Truck HPT

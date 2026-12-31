@@ -1727,41 +1727,341 @@
    "id": "l-sealer-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "L Sealer Tunnel Machine",
-   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619720661/MV/MV/MM/120019630/l-sealer-tunnel-machine-500x500.jpg"
+   "text": "L sealer with shrink tunnel.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Max Seal Area",
+     "400×300 mm"
+    ],
+    [
+     "Maximum Sealing Size",
+     "800 × 600 mm (31.5 × 23.6 inch)"
+    ],
+    [
+     "Sealing Type",
+     "Semi Auto L Sealer"
+    ],
+    [
+     "Packing Speed",
+     "300–500 pcs/h (5–8 pcs/min)"
+    ],
+    [
+     "Film Material",
+     "PE, PVC, POF"
+    ],
+    [
+     "Application",
+     "Notebook Packing, Bottle Packing, Electronics, Box Packaging, Garment Packing, Toys & Stationery, Food Packaging, Pharmaceutical, Paper Plate Packaging, FMCG"
+    ],
+    [
+     "Sealing Speed",
+     "5–10 packs/min"
+    ],
+    [
+     "Voltage",
+     "230 V"
+    ],
+    [
+     "Max Film Width",
+     "650 mm"
+    ],
+    [
+     "Power Supply",
+     "220 V Single Phase"
+    ],
+    [
+     "Power Consumption",
+     "3 kW"
+    ],
+    [
+     "Suitable Film",
+     "PP, LDPE, PE, LLDPE, PVC, POF, BOPP"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619720661/MV/MV/MM/120019630/l-sealer-tunnel-machine-1000x1000.jpg",
+   "price": "₹22,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619720661/MV/MV/MM/120019630/l-sealer-tunnel-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/629777693/WZ/SX/EY/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/629777695/YM/ME/WG/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/629777696/MS/LK/NG/120019630/product.jpg"
+   ],
+   "about": "Shrink packaging machine that seals and heat shrinks products, for food, cosmetics, pharmaceuticals, stationery and industrial packaging."
   },
   {
    "id": "mini-shrink-wrap-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "Mini Shrink Wrap Tunnel Machine",
-   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661980056/WA/XC/DI/120019630/mini-shrink-wrap-tunnel-machine-500x500.jpg"
+   "text": "Compact electric shrink tunnel.",
+   "specs": [
+    [
+     "Application",
+     "Food & Beverage, Pharmaceuticals, Oil, Cosmetics, Fertilizer, Electronics, Automobiles, FMCG"
+    ],
+    [
+     "Machine Type",
+     "Shrink Tunnel Only"
+    ],
+    [
+     "Heating Type",
+     "Electric"
+    ],
+    [
+     "Production Capacity",
+     "2000 pcs/hr"
+    ],
+    [
+     "Tunnel Size",
+     "500 × 350 mm (W × H)"
+    ],
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ],
+    [
+     "Packaging Speed",
+     "Up to 60 packs/min"
+    ],
+    [
+     "Power Rating",
+     "6 kW"
+    ],
+    [
+     "Phase",
+     "Single Phase"
+    ],
+    [
+     "Voltage",
+     "230 V"
+    ],
+    [
+     "Power Consumption",
+     "6 kW"
+    ],
+    [
+     "Conveyor Type",
+     "Roller"
+    ],
+    [
+     "Film Compatibility",
+     "PVC, PP, POF, LDPE"
+    ],
+    [
+     "Conveyor Loading Capacity",
+     "10 kg"
+    ],
+    [
+     "Temperature Range",
+     "80–300 °C"
+    ],
+    [
+     "Conveyor Speed",
+     "0–10 m/min"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661980056/WA/XC/DI/120019630/mini-shrink-wrap-tunnel-machine-1000x1000.jpg",
+   "price": "₹15,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661980056/WA/XC/DI/120019630/mini-shrink-wrap-tunnel-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661980064/RP/LW/ML/120019630/mini-shrink-wrap-tunnel-machine.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661980065/RC/CT/QM/120019630/mini-shrink-wrap-tunnel-machine.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/630427445/NW/EA/OQ/120019630/prod-20260730-1757052449255100527947342-jpg.jpg"
+   ],
+   "about": "Shrink tunnel with conveyor and adjustable temperature and speed for continuous packaging."
   },
   {
    "id": "l-sealing-online-shrink-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "L Sealing Online Shrink Tunnel Machine",
-   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620630505/UA/TW/PJ/120019630/l-sealing-with-online-shrink-tunnel-500x500.jpg"
+   "text": "Automatic L sealer with online shrink tunnel.",
+   "specs": [
+    [
+     "Application",
+     "FMCG, Electronics, Oil, Food & Beverage, Cosmetics, Fertilizer, Pharmaceuticals, Automobiles"
+    ],
+    [
+     "Tunnel Size",
+     "450 × 250 mm"
+    ],
+    [
+     "Heating Type",
+     "Electric"
+    ],
+    [
+     "Production Capacity",
+     "1500 pcs/hr"
+    ],
+    [
+     "Automation Grade",
+     "Automatic"
+    ],
+    [
+     "Power Rating",
+     "9 kW"
+    ],
+    [
+     "Phase",
+     "Three Phase"
+    ],
+    [
+     "Voltage",
+     "380 V"
+    ],
+    [
+     "Power Consumption",
+     "12 kW"
+    ],
+    [
+     "Conveyor Type",
+     "Roller"
+    ],
+    [
+     "Film Compatibility",
+     "PVC, LDPE"
+    ],
+    [
+     "Temperature Range",
+     "50–250 °C"
+    ],
+    [
+     "Conveyor Loading Capacity",
+     "80 kg"
+    ],
+    [
+     "Conveyor Speed",
+     "0–20 m/min"
+    ],
+    [
+     "Machine Type",
+     "Floor Model"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620630505/UA/TW/PJ/120019630/l-sealing-with-online-shrink-tunnel-1000x1000.jpg",
+   "price": "₹1,50,000 / Unit",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/620630505/UA/TW/PJ/120019630/l-sealing-with-online-shrink-tunnel-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661978602/BG/SV/FM/120019630/l-sealing-online-shrink-tunnel-machine.jpeg"
+   ]
   },
   {
    "id": "l-sealing-shrink-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "L Sealing Shrink Tunnel Machine",
-   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2021/3/PB/UU/DD/120019630/1615885749233-jpg-500x500.jpg"
+   "text": "Automatic L sealer with shrink tunnel.",
+   "specs": [
+    [
+     "Machine Type",
+     "L Sealer With Tunnel"
+    ],
+    [
+     "Automation Grade",
+     "Automatic"
+    ],
+    [
+     "Tunnel Size",
+     "800 × 400 mm"
+    ],
+    [
+     "Film Compatibility",
+     "PVC"
+    ],
+    [
+     "Power Rating",
+     "6 kW"
+    ],
+    [
+     "Packing Speed",
+     "30 packs/min"
+    ],
+    [
+     "Phase",
+     "Single Phase"
+    ],
+    [
+     "Structure Material",
+     "Mild Steel"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642170084/NY/MJ/EH/120019630/product.jpg",
+   "price": "₹5,50,000 / Unit",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642170084/NY/MJ/EH/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642170069/XQ/QC/JO/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642170931/PO/ID/JL/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642170922/PL/JY/ZH/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642171376/NT/OO/XP/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2021/3/PB/UU/DD/120019630/1615885749233-jpg-250x250.jpg"
+   ]
   },
   {
    "id": "shrink-wrapping-l-type-machines-service",
    "range": "shrink-tunnel",
    "name": "Shrink Wrapping L Type Machines Service",
-   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/645028225/RJ/EB/RG/120019630/product-500x500.jpg"
+   "text": "Repair and maintenance for packaging machines.",
+   "specs": [
+    [
+     "Film Material",
+     "PVC Shrink Film"
+    ],
+    [
+     "Application",
+     "Bottle Bundling, Carton Wrapping, Pallet Wrapping, Retail Packs, Industrial Parts"
+    ],
+    [
+     "Service Mode",
+     "Onsite Service"
+    ],
+    [
+     "Pack Size Range",
+     "Small Packs, Medium Packs, Large Packs, Pallet Size"
+    ],
+    [
+     "Printing",
+     "Plain Film"
+    ],
+    [
+     "Shrink Method",
+     "L Sealer with Tunnel"
+    ],
+    [
+     "Industry Served",
+     "Food, Beverage, Pharma, FMCG, Automotive"
+    ],
+    [
+     "Services Listed",
+     "Packaging machine repair; shrink tunnel repair; belt shrink tunnel service; packaging machinery maintenance; band sealer repair; FFS machine service; filling machine repair; capping machine service; labeling machine repair; induction sealer repair; industrial packaging machine repair"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/645028225/RJ/EB/RG/120019630/product-1000x1000.jpg",
+   "price": "₹2,500 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645028225/RJ/EB/RG/120019630/product-1000x1000.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071909/EZ/RB/PW/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071911/FA/CJ/NG/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071914/WH/HE/KI/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071915/DG/WD/QI/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071916/OD/HS/ES/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071922/XC/AO/ND/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071921/HG/JA/PN/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071924/WX/RM/WO/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071923/LJ/VZ/BW/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071920/II/GM/MI/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071937/EI/WH/EO/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/645071941/JT/EO/SZ/120019630/product.jpg"
+   ],
+   "about": "All India packaging machine repair, maintenance and technical service, including belt shrink tunnel, band sealer, FFS, liquid and powder filling, capping, labeling and induction sealing machines."
   },
   {
    "id": "shrink-wrapping-machine",
@@ -1994,17 +2294,146 @@
    "id": "oval-bottle-labeling-machine",
    "range": "labeling-machine",
    "name": "Oval Bottle Labeling Machine",
-   "text": "Listed under Labeling Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619731529/FB/ZI/LP/120019630/bottle-labeling-machine-500x500.jpg"
+   "text": "Self-adhesive single side bottle labeler.",
+   "specs": [
+    [
+     "Bottle Type",
+     "Round (as listed)"
+    ],
+    [
+     "Production Capacity",
+     "3000–3600 bottles/hour"
+    ],
+    [
+     "Labelling Type",
+     "Self-Adhesive"
+    ],
+    [
+     "Labeling Sides",
+     "Single Side"
+    ],
+    [
+     "Bottle Shape",
+     "Round"
+    ],
+    [
+     "Product Size",
+     "101–500 ml"
+    ],
+    [
+     "Container Material",
+     "Paper, HDPE, Plastic, PET, Metal, Tin, Aluminum, Glass"
+    ],
+    [
+     "Voltage",
+     "230 V"
+    ],
+    [
+     "Material",
+     "Stainless Steel 304"
+    ],
+    [
+     "Application",
+     "Food & Beverage, Ayurvedic, Pharmaceutical, Water & Beverages, Cosmetics, Chemical, Agrochemical"
+    ],
+    [
+     "Drive Mechanism",
+     "Stepper Motor"
+    ],
+    [
+     "Labelling Speed",
+     "50 bpm"
+    ],
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ],
+    [
+     "Machine Type",
+     "Automatic"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619731529/FB/ZI/LP/120019630/bottle-labeling-machine-1000x1000.jpg",
+   "price": "₹1,50,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619731529/FB/ZI/LP/120019630/bottle-labeling-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661978513/VV/VP/ZL/120019630/oval-bottle-labeling-machine.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642191826/DQ/EC/UO/120019630/product-jpeg.jpg"
+   ]
   },
   {
    "id": "round-bottle-labeling-machine",
    "range": "labeling-machine",
    "name": "Round Bottle Labeling Machine",
-   "text": "Listed under Labeling Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619728113/UE/HD/NH/120019630/round-bottle-labeling-machine-500x500.jpg"
+   "text": "Wrap around labeler for round bottles.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ],
+    [
+     "Bottle Type",
+     "Round"
+    ],
+    [
+     "Production Capacity",
+     "1000–1500 bottles/hour"
+    ],
+    [
+     "Machine Type",
+     "Semi Automatic"
+    ],
+    [
+     "Labelling Type",
+     "Self-Adhesive"
+    ],
+    [
+     "Labeling Sides",
+     "Wrap Around"
+    ],
+    [
+     "Bottle Shape",
+     "Round"
+    ],
+    [
+     "Product Size",
+     "501–1000 ml"
+    ],
+    [
+     "Container Material",
+     "Glass, Aluminum, PET, Tin, HDPE, Metal, Plastic, Paper"
+    ],
+    [
+     "Voltage",
+     "230 V"
+    ],
+    [
+     "Material",
+     "Stainless Steel"
+    ],
+    [
+     "Application",
+     "Water & Beverages, Cosmetics, Pharmaceutical, Agrochemical, Food & Beverage, Chemical, Ayurvedic"
+    ],
+    [
+     "Labelling Speed",
+     "40 bpm"
+    ],
+    [
+     "Drive Mechanism",
+     "AC Motor"
+    ],
+    [
+     "Label Material",
+     "PVC, PLA, OPS, PET"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619728113/UE/HD/NH/120019630/round-bottle-labeling-machine-1000x1000.jpg",
+   "price": "₹18,500 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619728113/UE/HD/NH/120019630/round-bottle-labeling-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661693384/AL/RU/WW/120019630/round-bottle-labeling-machine.jpeg"
+   ]
   },
   {
    "id": "tij-inkjet-machine-printer",
@@ -2026,17 +2455,137 @@
    "id": "tij-batch-coding-machine",
    "range": "coding-machine",
    "name": "TIJ Batch Coding Machine",
-   "text": "Listed under Coding Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619761912/RM/HM/LS/120019630/tij-batch-coding-machine-500x500.jpg"
+   "text": "Automatic thermal inkjet batch coder for conveyor lines.",
+   "specs": [
+    [
+     "Operation Mode",
+     "Automatic"
+    ],
+    [
+     "Machine Type",
+     "Online/Conveyor Inkjet"
+    ],
+    [
+     "Printing Technology",
+     "Thermal Inkjet (TIJ)"
+    ],
+    [
+     "Max Print Height",
+     "25.4 mm (1 Inch)"
+    ],
+    [
+     "Brand",
+     "Nilkamal"
+    ],
+    [
+     "Model",
+     "8920"
+    ],
+    [
+     "Automation Grade",
+     "Automatic"
+    ],
+    [
+     "Printing Material",
+     "Flexible Packaging, Metal, Paper & Corrugated, Egg, Plastic, Wood, Glass, Pipes & Cables"
+    ],
+    [
+     "Body Material",
+     "Stainless Steel"
+    ],
+    [
+     "Printing Speed",
+     "31-60 m/min"
+    ],
+    [
+     "Connectivity",
+     "USB"
+    ],
+    [
+     "No. of Lines",
+     "4 Lines"
+    ],
+    [
+     "Printing Height",
+     "12.7 mm (0.5 inch)"
+    ],
+    [
+     "Print Content",
+     "Batch Number, MRP, Manufacturing Date, Time, Logo, Expiry Date, Barcode, Serial Number, QR"
+    ],
+    [
+     "Ink Type",
+     "Solvent Based"
+    ],
+    [
+     "Material",
+     "Metal, Stainless Steel, Plastic"
+    ],
+    [
+     "Ink Colour",
+     "Black"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619761912/RM/HM/LS/120019630/tij-batch-coding-machine-1000x1000.jpg",
+   "price": "₹50,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619761912/RM/HM/LS/120019630/tij-batch-coding-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619762654/GG/GD/VP/120019630/tij-batch-coding-machine.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661693508/CC/EV/TA/120019630/tij-batch-coding-machine.jpeg"
+   ]
   },
   {
    "id": "online-batch-coding-machine",
    "range": "coding-machine",
    "name": "Online Batch Coding Machine",
-   "text": "Listed under Coding Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621903255/PB/IR/KF/120019630/product-jpeg-500x500.jpg"
+   "text": "Online TIJ batch coder with touch screen.",
+   "specs": [
+    [
+     "Printing Technology",
+     "TIJ"
+    ],
+    [
+     "Conveyor Speed",
+     "61–90 m/min"
+    ],
+    [
+     "Max Print Lines",
+     "More Than 4 Lines"
+    ],
+    [
+     "Ink Type",
+     "Solvent Based"
+    ],
+    [
+     "Application",
+     "Pouches, Tubes, Foil, Labels, Cables, Bottles, Cartons"
+    ],
+    [
+     "Interface",
+     "Touch Screen"
+    ],
+    [
+     "Number of Print Heads",
+     "1 Head"
+    ],
+    [
+     "Structure Material",
+     "Aluminium"
+    ],
+    [
+     "Country Of Origin",
+     "Imported"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621903262/QS/YP/FH/120019630/product-jpeg.jpg",
+   "price": "₹18,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/621903262/QS/YP/FH/120019630/product-jpeg.jpg"
+   ]
   },
   {
    "id": "ultrasonic-tubes-sealing-machine",
@@ -2096,15 +2645,84 @@
    "id": "handy-capper-machine",
    "range": "capping-machine",
    "name": "Handy Capper Machine",
-   "text": "Listed under Capping Machine. Ask us for specifications and price.",
-   "specs": []
+   "text": "Hand operated capping machine.",
+   "specs": [
+    [
+     "Operation Mode",
+     "Hand Operated"
+    ],
+    [
+     "Output Speed",
+     "20 bpm"
+    ],
+    [
+     "Bottle Volume Capacity",
+     "1 Ltr, 300 ml, 500 ml, 650 ml, 200 ml, 750 ml"
+    ],
+    [
+     "Cap Size Range",
+     "18-28 mm"
+    ],
+    [
+     "Container Diameter Range",
+     "40-80 mm"
+    ],
+    [
+     "Application",
+     "Juice Bottles, Soft Drink, Beer, Energy Drink"
+    ]
+   ],
+   "price": "₹6,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619716838/XH/KJ/GJ/120019630/handy-capper-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/619717959/DM/AG/WK/120019630/handy-capper-machine.jpg"
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619716838/XH/KJ/GJ/120019630/handy-capper-machine-1000x1000.jpg"
   },
   {
    "id": "semi-auto-lug-capping-machine",
    "range": "capping-machine",
    "name": "Semi Auto Lug Capping Machine",
-   "text": "Listed under Capping Machine. Ask us for specifications and price.",
-   "specs": []
+   "text": "Semi automatic capper for lug caps.",
+   "specs": [
+    [
+     "Operation Mode",
+     "Semi Automatic"
+    ],
+    [
+     "Container Diameter Range",
+     "60-120 mm"
+    ],
+    [
+     "Output Speed",
+     "10 bpm"
+    ],
+    [
+     "Cap Size Range",
+     "100 mm"
+    ],
+    [
+     "Cap Material",
+     "Aluminium Lug, Tin Plate, Steel, Twist Off Lug"
+    ],
+    [
+     "Heater Load",
+     "2 kW"
+    ],
+    [
+     "Container Material",
+     "PP, PET, Glass, HDPE"
+    ],
+    [
+     "Body Material",
+     "SS304 Guard MS Base"
+    ]
+   ],
+   "price": "₹28,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/621970423/JD/BE/VV/120019630/product-jpeg-1000x1000.jpg"
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621970423/JD/BE/VV/120019630/product-jpeg-1000x1000.jpg"
   },
   {
    "id": "handheld-induction-sealer",
