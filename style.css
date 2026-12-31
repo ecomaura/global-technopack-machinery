@@ -86,7 +86,6 @@ footer{background:#00113a;padding:56px 0 calc(90px + env(safe-area-inset-bottom)
 @media(max-width:520px){.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.chips button{flex:none}.logo{width:168px}header .wrap{gap:8px}.form{grid-template-columns:minmax(0,1fr)}.actions .btn{width:100%}.big{width:30px;height:30px}.feats .wrap{gap:14px}.feats .wrap div{gap:8px}.feats p{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;translate:none}@view-transition{navigation:none}}
 
-.price{font-weight:800;color:var(--red)}
 .thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .thumbs button{width:64px;height:64px;padding:2px;background:#fff;border:2px solid var(--line);border-radius:8px;cursor:pointer}
 .thumbs button[aria-pressed=true]{border-color:var(--blue)}

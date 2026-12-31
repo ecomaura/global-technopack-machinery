@@ -58,14 +58,13 @@ def page(path, title, desc, body):
 <script src="{up}site.js?v={V}"></script></body></html>'''
     (OUT/path).write_text(s, encoding="utf-8")
 
-def price(p): return f'<p class="price">{e(p["price"])}</p>' if p.get("price") else ""
 def photos(p, up):
     main, more = ph(p["name"],up,p["id"]), p.get("images", [])
     if len(more) < 2: return f'<div>{main}</div>'
     t = "".join(f'<button type="button" aria-label="Show photo {n}" aria-pressed="{str(n==1).lower()}"><img src="{e(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>' for n,u in enumerate(more,1))
     return f'<div class="photos">{main}<div class="thumbs">{t}</div></div>'
 def card(p, up=""):
-    return f'<article class="card rv" data-range="{p["range"]}"><a href="{up}products/{p["id"]}.html?v={V}">{ph(p["name"],up,p["id"])}<div class="cb"><h3>{e(p["name"])}</h3><p>{e(p["text"])}</p>{price(p)}<span class="more">View details{icon("arrow-right")}</span></div></a></article>'
+    return f'<article class="card rv" data-range="{p["range"]}"><a href="{up}products/{p["id"]}.html?v={V}">{ph(p["name"],up,p["id"])}<div class="cb"><h3>{e(p["name"])}</h3><p>{e(p["text"])}</p><span class="more">View details{icon("arrow-right")}</span></div></a></article>'
 def cards(items, up=""): return f'<div class="grid">{"".join(card(p,up) for p in items)}</div>'
 def sec(inner, cls=""): return f'<section class="{cls}"><div class="wrap">{inner}</div></section>'
 def tiles(items): return '<div class="grid four">' + "".join(f'<div class="tile rv">{icon(i,"big")}<h3>{e(t)}</h3><p>{e(x)}</p></div>' for i,t,x in items) + "</div>"
@@ -111,7 +110,7 @@ for p in P:
     spec = ('<table>'+"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a,b in p["specs"])+'</table>') if p["specs"] else "<p>Ask us for specifications for your output and container.</p>"
     page(f'products/{p["id"]}.html', p["name"]+" | Global Technopack Machinery", p["text"],
      banner(e(R[p["range"]]["name"]), e(p["name"]), e(p["text"]))+
-     sec(f'<div class="split top-a rv">{photos(p,"../")}<div>{price(p)}{f'<p>{e(p["about"])}</p>' if p.get("about") else ""}<h2>Specifications</h2>{spec}<div class="actions"><a class="btn wa" target="_blank" rel="noopener" href="{wa("Hi Global Technopack, please quote for: "+p["name"].replace("&amp;","&"))}">{icon("whatsapp")}Quote on WhatsApp</a>{btn("../contact.html?v="+V+"&machine="+p["id"],"Send enquiry","ghost")}</div></div></div>')+
+     sec(f'<div class="split top-a rv">{photos(p,"../")}<div>{f'<p>{e(p["about"])}</p>' if p.get("about") else ""}<h2>Specifications</h2>{spec}<div class="actions"><a class="btn wa" target="_blank" rel="noopener" href="{wa("Hi Global Technopack, please quote for: "+p["name"].replace("&amp;","&"))}">{icon("whatsapp")}Quote on WhatsApp</a>{btn("../contact.html?v="+V+"&machine="+p["id"],"Send enquiry","ghost")}</div></div></div>')+
      (sec(head("More","Related Products")+cards(rel,"../"),"soft") if (rel:=[q for q in P if q["range"]==p["range"] and q!=p]) else ""))
 page("about.html","About Us | Global Technopack Machinery","About Global Technopack Machinery.", banner("About us","Packaging machinery since 1985","Global Technopack Machinery, Lower Parel, Mumbai.")+
  sec(f'<div class="split rv">{ph("Office photo","","office")}<div><h2>Who we are</h2><p>A Mumbai supplier of filling, sealing, wrapping, coding, labelling, capping and strapping machines, with repair service.</p><p>Tell us what you pack and we help you choose a suitable model.</p></div></div>')+sec(head("Why Global Technopack","Why Choose Us")+why,"soft"))
