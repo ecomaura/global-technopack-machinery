@@ -1377,41 +1377,319 @@
    "id": "l-sealing-machine",
    "range": "sealing-machines",
    "name": "L Sealing Machine",
-   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620631106/YL/SK/GJ/120019630/l-sealing-machine-500x500.jpg"
+   "text": "Semi automatic table-top L sealer.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ],
+    [
+     "Max Seal Area",
+     "500 × 400 mm"
+    ],
+    [
+     "Maximum Sealing Size",
+     "250 × 200 mm (9.8 × 7.9 inch)"
+    ],
+    [
+     "Sealing Type",
+     "Manual L Sealer"
+    ],
+    [
+     "Packing Speed",
+     "300–500 pcs/h (5–8 pcs/min)"
+    ],
+    [
+     "Film Material",
+     "PVC, PE"
+    ],
+    [
+     "Application",
+     "Food packaging"
+    ],
+    [
+     "Sealing Speed",
+     "5–10 packs/min"
+    ],
+    [
+     "Voltage",
+     "220 V"
+    ],
+    [
+     "Max Film Width",
+     "450 mm"
+    ],
+    [
+     "Power Supply",
+     "220 V Single Phase"
+    ],
+    [
+     "Power Consumption",
+     "4 kW"
+    ],
+    [
+     "With Shrink Tunnel",
+     "No"
+    ],
+    [
+     "Suitable Film",
+     "PP"
+    ],
+    [
+     "Mounting Type",
+     "Table Top"
+    ],
+    [
+     "Body Material",
+     "MS Powder Coated"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620631106/YL/SK/GJ/120019630/l-sealing-machine-1000x1000.jpg",
+   "price": "₹28,000 / Unit"
   },
   {
    "id": "foil-sealing-machine",
    "range": "sealing-machines",
    "name": "Foil Sealing Machine",
-   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620627825/UY/OG/CJ/120019630/foil-sealing-machine-500x500.jpg"
+   "text": "Table-top heat foil sealer.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Sealing Type",
+     "Heat foil sealing"
+    ],
+    [
+     "Sealing Diameter",
+     "20–130 mm (0.79–5.12 inch)"
+    ],
+    [
+     "Cap Diameter",
+     "80–120 mm"
+    ],
+    [
+     "Production Capacity",
+     "10–50 bottles/min"
+    ],
+    [
+     "Mounting Type",
+     "Table Top"
+    ],
+    [
+     "Machine Type",
+     "Cup Sealing"
+    ],
+    [
+     "Container Material",
+     "Plastic, glass, PET, HDPE"
+    ],
+    [
+     "Voltage",
+     "230 V"
+    ],
+    [
+     "Sealing Speed",
+     "20–40 bpm"
+    ],
+    [
+     "Container Type",
+     "Cup, can, bottle, tube, jar, pouch"
+    ],
+    [
+     "Power Output",
+     "2 kW"
+    ],
+    [
+     "Application",
+     "Pharmaceutical packaging, oil bottle sealing, ghee packaging, jar sealing, confectionery packaging, pickle packaging, lassi glass sealing"
+    ],
+    [
+     "Power Consumption",
+     "2 kW"
+    ],
+    [
+     "Brand",
+     "N-Pack"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ],
+    [
+     "Material Used",
+     "PET, glass, plastic"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620627825/UY/OG/CJ/120019630/foil-sealing-machine-1000x1000.jpg",
+   "price": "₹5,000 / Piece"
   },
   {
    "id": "nitrogen-flushing-band-sealing-machine",
    "range": "sealing-machines",
    "name": "Nitrogen Flushing Band Sealing Machine",
-   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620629606/IJ/EJ/WE/120019630/band-sealer-machine-with-nitrogen-flushing-500x500.png"
+   "text": "Band sealer with nitrogen flushing.",
+   "specs": [
+    [
+     "Machine Type",
+     "Band Sealer"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Function",
+     "Sealing, nitrogen flushing"
+    ],
+    [
+     "Gas Used",
+     "Nitrogen"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ],
+    [
+     "Packing Speed",
+     "20 packs/min"
+    ],
+    [
+     "Model",
+     "FRB-7701N"
+    ],
+    [
+     "Application",
+     "Snacks, spices, tea, coffee, dry fruits, namkeen, biscuits"
+    ],
+    [
+     "Features",
+     "Plug and play, height-adjustable stand, external nitrogen cylinder required"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620629606/IJ/EJ/WE/120019630/band-sealer-machine-with-nitrogen-flushing-1000x1000.png",
+   "price": "₹12,000 / Piece"
   },
   {
    "id": "foot-operated-tube-sealing-machine",
    "range": "sealing-machines",
    "name": "Foot Operated Tube Sealing Machine",
-   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621983875/AX/RN/SQ/120019630/product-jpeg-500x500.jpg"
+   "text": "Foot operated sealer for plastic and laminated tubes.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Production Capacity",
+     "10–20 tubes/min (600–1200 tubes/hr)"
+    ],
+    [
+     "Tube Material",
+     "Plastic, laminated"
+    ],
+    [
+     "Tube Diameter",
+     "50–60 mm"
+    ],
+    [
+     "Machine Construction Material",
+     "Stainless Steel 316"
+    ],
+    [
+     "Filling Range",
+     "10–100 ml"
+    ],
+    [
+     "Number of Heads",
+     "Single head"
+    ],
+    [
+     "Contact Material",
+     "SS 304"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Application",
+     "Cosmetic, food, pharma, toothpaste"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621983875/AX/RN/SQ/120019630/product-jpeg-1000x1000.jpg",
+   "price": "₹26,000 / Piece"
   },
   {
    "id": "induction-sealing-machine",
    "range": "sealing-machines",
    "name": "Induction Sealing Machine",
-   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619702931/UR/KA/QJ/120019630/induction-sealing-machine-500x500.jpg"
+   "text": "Inline conveyor induction sealer.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ],
+    [
+     "Mounting Type",
+     "Conveyor Type"
+    ],
+    [
+     "Machine Type",
+     "Inline Conveyor"
+    ],
+    [
+     "Cap Diameter",
+     "80 mm"
+    ],
+    [
+     "Production Capacity",
+     "20–40 bottles/min"
+    ],
+    [
+     "Output Capacity",
+     "2000 to 3000 BPH"
+    ],
+    [
+     "Sealing Diameter",
+     "20–100 mm (0.8–3.9 inch)"
+    ],
+    [
+     "Container Material",
+     "ABS, glass, PET, PP, HDPE"
+    ],
+    [
+     "Voltage",
+     "230 V"
+    ],
+    [
+     "Seal Foil Type",
+     "Two Piece Wad, Induction Wad, Aluminium Foil, One Piece Wad"
+    ],
+    [
+     "Cooling System",
+     "Air Cooled"
+    ],
+    [
+     "Cooling Type",
+     "Air Cooled"
+    ],
+    [
+     "Body Material",
+     "MS Powder Coated"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619702931/UR/KA/QJ/120019630/induction-sealing-machine-1000x1000.jpg",
+   "price": "₹40,000 / Piece"
   },
   {
    "id": "teflon-belt-for-band-sealer",
@@ -2059,6 +2337,154 @@
    "price": "₹8,500 / Piece",
    "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/629948428/TT/YF/YT/120019630/prod-20260729-1507455500120564787684374-jpg-1000x1000.jpg",
    "about": "Industrial continuous band sealer with conveyor belt, digital temperature controller and emergency stop."
+  },
+  {
+   "id": "ms-band-sealing-machine",
+   "range": "sealing-machines",
+   "name": "MS Band Sealing Machine",
+   "text": "Vertical mild steel band sealer.",
+   "specs": [
+    [
+     "Orientation",
+     "Vertical"
+    ],
+    [
+     "Mounting Type",
+     "Vertical"
+    ],
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ],
+    [
+     "Max. Pouch Load",
+     "3 kg"
+    ],
+    [
+     "Brand",
+     "Dingye"
+    ],
+    [
+     "Sealing Width",
+     "10 mm"
+    ],
+    [
+     "Sealing Speed",
+     "12 m/min"
+    ],
+    [
+     "Film Material",
+     "BOPP, aluminium foil, laminated pouch, PP, metallic pouch, LDPE"
+    ],
+    [
+     "Power",
+     "500 W"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ],
+    [
+     "Model Name/Number",
+     "FR-900"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ],
+    [
+     "Features",
+     "Embossing, nitrogen flushing, counter function, conveyor, air filling, vacuum system, batch coding"
+    ]
+   ],
+   "price": "₹8,000 / Piece",
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619754159/NF/YZ/WN/120019630/ms-band-sealer-machine-1000x1000.jpg"
+  },
+  {
+   "id": "continuous-band-sealer-machine",
+   "range": "sealing-machines",
+   "name": "Continuous Band Sealer Machine",
+   "text": "Horizontal FR-400 continuous band sealer.",
+   "specs": [
+    [
+     "Minimum Order Quantity",
+     "1 Unit"
+    ],
+    [
+     "Orientation",
+     "Horizontal"
+    ],
+    [
+     "Mounting Type",
+     "Horizontal"
+    ],
+    [
+     "Brand",
+     "Hualian"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Model",
+     "FR-400"
+    ],
+    [
+     "Max. Pouch Load",
+     "5 kg"
+    ],
+    [
+     "Sealing Type",
+     "Heat Sealing"
+    ],
+    [
+     "Sealing Speed",
+     "0–6 m/min"
+    ],
+    [
+     "Conveyor Speed",
+     "10 m/min"
+    ],
+    [
+     "Sealing Width",
+     "8 mm"
+    ],
+    [
+     "Temperature Range",
+     "200 °C"
+    ],
+    [
+     "Power",
+     "370 W"
+    ],
+    [
+     "Body Material",
+     "MS Powder Coated"
+    ],
+    [
+     "Material Compatibility",
+     "PE Film"
+    ],
+    [
+     "Phase Type",
+     "Three Phase"
+    ],
+    [
+     "Machine Body Material",
+     "Stainless Steel"
+    ],
+    [
+     "Usage Application",
+     "Snacks packing"
+    ],
+    [
+     "Feature",
+     "Conveyor belt"
+    ]
+   ],
+   "price": "₹10,000 / Unit",
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620626362/IA/SM/SX/120019630/continuous-band-sealer-machine-1000x1000.jpg"
   }
  ],
  "industries": [
