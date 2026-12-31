@@ -30,27 +30,28 @@ def page(path, title, desc, body):
     up = "../" * path.count("/"); cur = path.split("/")[0]
     link = lambda h,t: f'<a href="{up}{h}?v={V}"{" aria-current=page" if cur==h or h.startswith(cur+".") else ""}>{t}</a>'
     drop = "".join(f'<a href="{up}products.html?v={V}#{r["id"]}">{e(r["name"])}</a>' for r in D["ranges"]) + link("services.html","Services")
-    logo = f'<a class="logo" href="{up}index.html?v={V}"><img src="{up}images/logo.png?v={V}" alt="Trumark Packaging Solutions LLP" width="681" height="168"></a>'
+    logo = f'<a class="logo" href="{up}index.html?v={V}"><img src="{up}images/logo.png?v={V}" alt="Global Technopack Machinery" width="900" height="256"></a>'
     s = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="icon" href="{up}images/logo.png?v={V}">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="{up}images/favicon.png?v={V}">
+<meta name="theme-color" content="#011b52">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}style.css?v={V}"></head><body>
-<div class="top"><div class="wrap"><span>{icon("map-pin")}Mumbai, India</span><span class="wide">Welcome to Trumark Packaging Solutions LLP</span><a href="tel:{TELH}">{icon("phone")}{TEL}</a></div></div>
+<div class="top"><div class="wrap"><span>{icon("map-pin")}Mumbai, India</span><span class="wide">Welcome to Global Technopack Machinery</span><a href="tel:{TELH}">{icon("phone")}{TEL}</a></div></div>
 <header><div class="wrap">{logo}
 <nav id="nav">{link("index.html","Home")}<div class="dd"><span class="ddh">{link("products.html","Products &amp; Services")}<button class="ddb" aria-label="Show product ranges" aria-expanded="false">{icon("chevron-down")}</button></span><div class="menu">{drop}</div></div>{link("industries.html","Industries")}{link("about.html","About Us")}{link("gallery.html","Gallery")}{link("contact.html","Contact Us")}</nav>
 <a class="round" href="{up}products.html?v={V}#search" aria-label="Search products">{icon("search")}</a>
 {btn(up+"contact.html?v="+V,"Get in Touch","cta")}
 <button class="round burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">{icon("menu")}</button></div></header>
 <main>{body}
-<section class="band"><div class="wrap split rv"><div><h2>Need a machine for your line?</h2><p>Tell us your product, container and output.</p></div><div class="actions"><a class="btn wa" href="{wa("Hi Trumark, I need a machine for my line.")}" target="_blank" rel="noopener">{icon("whatsapp")}Chat on WhatsApp</a><a class="btn light" href="tel:{TELH}">{icon("phone")}Call us</a></div></div></section></main>
+<section class="band"><div class="wrap split rv"><div><h2>Need a machine for your line?</h2><p>Tell us your product, container and output.</p></div><div class="actions"><a class="btn wa" href="{wa("Hi Global Technopack, I need a machine for my line.")}" target="_blank" rel="noopener">{icon("whatsapp")}Chat on WhatsApp</a><a class="btn light" href="tel:{TELH}">{icon("phone")}Call us</a></div></div></section></main>
 <footer><div class="wrap cols"><div><span class="chip">{logo}</span><p>Packaging, filling, coding and pharma machinery.</p></div>
 <div><h3>Pages</h3>{link("index.html","Home")}{link("about.html","About Us")}{link("services.html","Services")}{link("industries.html","Industries")}{link("gallery.html","Gallery")}{link("faq.html","FAQ")}{link("contact.html","Contact Us")}</div>
 <div><h3>Products</h3>{drop}</div>
 <div><h3>Reach us</h3><p>{icon("map-pin")} {e(ADDR)}</p><a href="tel:{TELH}">{icon("phone")} {TEL}</a></div></div>
-<p class="wrap copy">&copy; 2026 Trumark Packaging Solutions LLP</p></footer>
-<a class="float" href="{wa("Hi Trumark, I have an enquiry.")}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{icon("whatsapp")}</a>
+<p class="wrap copy">&copy; 2026 Global Technopack Machinery</p></footer>
+<a class="float" href="{wa("Hi Global Technopack, I have an enquiry.")}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{icon("whatsapp")}</a>
 <script src="{up}site.js?v={V}"></script></body></html>'''
     (OUT/path).write_text(s, encoding="utf-8")
 
@@ -78,7 +79,7 @@ form = f'''<form class="form rv" data-wa><label>Your name<input name="Name" requ
 
 feats = "".join(f'<div>{icon(i,"big")}<p><b>{a}</b><br>{b}</p></div>' for i,a,b in [("cog","Since 1985","in Mumbai"),("layers","Custom Solutions","for various industries"),("shield-check","Manual to","automatic models"),("headphones","Selection &amp;","operating support")])
 slides = "".join(f'<a class="card" href="products.html?v={V}#{r["id"]}">{ph(r["name"],"","range-"+r["id"])}<div class="cb"><h3>{e(r["name"])}</h3><span class="more">{sum(p["range"]==r["id"] for p in P)} products{icon("arrow-right")}</span></div></a>' for r in D["ranges"])
-page("index.html","Trumark Packaging Solutions LLP | Packaging machinery, Mumbai","Packaging machinery for pharma, food, cosmetics and allied industries.",
+page("index.html","Global Technopack Machinery | Packaging machinery, Mumbai","Packaging machinery for pharma, food, cosmetics and allied industries.",
 f'''<section class="hero" style="--bg:url('images/hero-bg.svg?v={V}')"><div class="wrap"><div class="copyblock"><span class="tag">Packaging machinery solutions</span>
 <h1>Complete Packaging Solutions for Your Business</h1><p>Packaging and process machinery for pharmaceuticals, food, cosmetics and allied industries.</p>
 <div class="actions">{btn("products.html?v="+V,"Explore Products")}<a class="btn ghost" href="contact.html?v={V}">Request a Quote</a></div></div></div></section>
@@ -86,8 +87,8 @@ f'''<section class="hero" style="--bg:url('images/hero-bg.svg?v={V}')"><div clas
 {sec(head("Our products","Our Product Range","Packaging and process machinery for efficient, accurate production.")+f'<div class="carousel"><button class="round prev" aria-label="Previous">{icon("chevron-left")}</button><div class="track">{slides}</div><button class="round next" aria-label="Next">{icon("chevron-right")}</button></div>',"soft")}
 {sec(head("Industries","Industries We Serve","Machinery for diverse industries and applications.")+inds,"dark")}
 {sec(head("Featured","Popular Machines")+cards([P[2],P[5],P[6]]))}
-{sec(head("Why Trumark","Why Choose Us")+why,"soft")}
-{sec(f'<div class="split rv">{ph("Workshop photo","","workshop")}<div><span class="tag">About us</span><h2>Packaging machinery from Mumbai</h2><p>Trumark is a manufacturer and exporter based in Lower Parel, supplying pharma, food, chemical and cosmetic manufacturers since 1985.</p>{btn("about.html?v="+V,"More about us")}</div></div>')}
+{sec(head("Why Global Technopack","Why Choose Us")+why,"soft")}
+{sec(f'<div class="split rv">{ph("Workshop photo","","workshop")}<div><span class="tag">About us</span><h2>Packaging machinery from Mumbai</h2><p>Global Technopack Machinery is a manufacturer and exporter based in Lower Parel, supplying pharma, food, chemical and cosmetic manufacturers since 1985.</p>{btn("about.html?v="+V,"More about us")}</div></div>')}
 {sec(head("Process","How We Work")+steps,"soft")}
 {sec(head("Services","What We Do")+services)}
 {sec(head("Gallery","Machines in Focus")+gallery(P[:6])+f'<p class="center">{btn("gallery.html?v="+V,"See the gallery")}</p>',"soft")}
@@ -95,20 +96,20 @@ f'''<section class="hero" style="--bg:url('images/hero-bg.svg?v={V}')"><div clas
 {sec(head("Enquiry","Request a Quote")+form,"soft")}''')
 
 chips = '<button data-f="" aria-pressed="true">All</button>' + "".join(f'<button data-f="{r["id"]}" aria-pressed="false">{e(r["name"])}</button>' for r in D["ranges"])
-page("products.html","Products | Trumark","All Trumark machines.", banner("Our products","Our Product Range","Filter by range or search by name.")+
+page("products.html","Products | Global Technopack Machinery","All Global Technopack machines.", banner("Our products","Our Product Range","Filter by range or search by name.")+
  sec(f'<label class="find">{icon("search")}<input id="q" type="search" placeholder="Search machines" aria-label="Search machines"></label><div class="chips">{chips}</div>{cards(P)}<p id="none" hidden>No machines match. Try another name or choose All.</p>',"soft"))
 for p in P:
     spec = ('<table>'+"".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a,b in p["specs"])+'</table>') if p["specs"] else "<p>Ask us for specifications for your output and container.</p>"
-    page(f'products/{p["id"]}.html', p["name"]+" | Trumark", p["text"],
+    page(f'products/{p["id"]}.html', p["name"]+" | Global Technopack Machinery", p["text"],
      banner(e(R[p["range"]]["name"]), e(p["name"]), e(p["text"]))+
-     sec(f'<div class="split top-a rv">{ph(p["name"],"../",p["id"])}<div><h2>Specifications</h2>{spec}<div class="actions"><a class="btn wa" target="_blank" rel="noopener" href="{wa("Hi Trumark, please quote for: "+p["name"].replace("&amp;","&"))}">{icon("whatsapp")}Quote on WhatsApp</a>{btn("../contact.html?v="+V+"&machine="+p["id"],"Send enquiry","ghost")}</div></div></div>')+
+     sec(f'<div class="split top-a rv">{ph(p["name"],"../",p["id"])}<div><h2>Specifications</h2>{spec}<div class="actions"><a class="btn wa" target="_blank" rel="noopener" href="{wa("Hi Global Technopack, please quote for: "+p["name"].replace("&amp;","&"))}">{icon("whatsapp")}Quote on WhatsApp</a>{btn("../contact.html?v="+V+"&machine="+p["id"],"Send enquiry","ghost")}</div></div></div>')+
      sec(head("More","Related Machines")+cards([q for q in P if q["range"]==p["range"] and q!=p],"../"),"soft"))
-page("about.html","About Us | Trumark","About Trumark Packaging Solutions LLP.", banner("About us","Packaging machinery since 1985","Trumark Packaging Solutions LLP, Lower Parel, Mumbai.")+
- sec(f'<div class="split rv">{ph("Office photo","","office")}<div><h2>Who we are</h2><p>A Mumbai manufacturer and exporter of batch printing and coding machines, blenders, homogenizers, tube and liquid fillers, filter presses, sealing and labelling equipment.</p><p>Tell us what you pack and we help you choose a suitable model.</p></div></div>')+sec(head("Why Trumark","Why Choose Us")+why,"soft"))
-page("services.html","Services | Trumark","Machine supply, customisation and support.", banner("Services","What We Do","From choosing a model to getting it running.")+sec(services)+sec(head("Process","How We Work")+steps,"soft"))
-page("industries.html","Industries | Trumark","Industries Trumark serves.", banner("Industries","Industries We Serve","Machinery for diverse applications.")+sec(inds,"soft"))
-page("gallery.html","Gallery | Trumark","Trumark machine gallery.", banner("Gallery","Machines in Focus","Photos of our machines.")+sec(gallery(P),"soft"))
-page("faq.html","FAQ | Trumark","Common questions.", banner("FAQ","Common Questions","Quick answers before you enquire.")+sec(faq,"soft"))
-page("contact.html","Contact Us | Trumark","Contact Trumark by WhatsApp or phone.", banner("Contact","Get in Touch","Send your requirement on WhatsApp or call us.")+
+page("about.html","About Us | Global Technopack Machinery","About Global Technopack Machinery.", banner("About us","Packaging machinery since 1985","Global Technopack Machinery, Lower Parel, Mumbai.")+
+ sec(f'<div class="split rv">{ph("Office photo","","office")}<div><h2>Who we are</h2><p>A Mumbai manufacturer and exporter of batch printing and coding machines, blenders, homogenizers, tube and liquid fillers, filter presses, sealing and labelling equipment.</p><p>Tell us what you pack and we help you choose a suitable model.</p></div></div>')+sec(head("Why Global Technopack","Why Choose Us")+why,"soft"))
+page("services.html","Services | Global Technopack Machinery","Machine supply, customisation and support.", banner("Services","What We Do","From choosing a model to getting it running.")+sec(services)+sec(head("Process","How We Work")+steps,"soft"))
+page("industries.html","Industries | Global Technopack Machinery","Industries Global Technopack serves.", banner("Industries","Industries We Serve","Machinery for diverse applications.")+sec(inds,"soft"))
+page("gallery.html","Gallery | Global Technopack Machinery","Global Technopack machine gallery.", banner("Gallery","Machines in Focus","Photos of our machines.")+sec(gallery(P),"soft"))
+page("faq.html","FAQ | Global Technopack Machinery","Common questions.", banner("FAQ","Common Questions","Quick answers before you enquire.")+sec(faq,"soft"))
+page("contact.html","Contact Us | Global Technopack Machinery","Contact Global Technopack by WhatsApp or phone.", banner("Contact","Get in Touch","Send your requirement on WhatsApp or call us.")+
  sec(f'<div class="split top-a"><div class="rv"><h2>Reach us</h2><p>{icon("phone")} <a href="tel:{TELH}">{TEL}</a></p><p>{icon("map-pin")} {e(ADDR)}</p><p>{icon("clock")} Message us on WhatsApp any time.</p><p><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shiv+Shakti+Industrial+Premises+Lower+Parel+Mumbai">{icon("map-pin")}Open in Maps</a></p></div>{form}</div>',"soft"))
 print(len(list(OUT.rglob("*.html"))),"pages, version",V)
