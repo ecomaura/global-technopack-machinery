@@ -40,3 +40,7 @@ $$("form[data-wa]").forEach(f => f.onsubmit = e => {
   const lines = [...new FormData(f)].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
   location.href = "https://wa.me/917977232678?text=" + encodeURIComponent("Hi Global Technopack, I have an enquiry.\n" + lines.join("\n"));
 });
+$$(".thumbs button").forEach(b => b.onclick = () => {
+  b.closest(".photos").querySelector(".ph img").src = b.firstElementChild.src;
+  $$(".thumbs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+});
