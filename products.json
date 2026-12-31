@@ -932,41 +932,446 @@
    "id": "stainless-steel-continuous-band-sealer-machine",
    "range": "pouch-sealing-machines",
    "name": "Stainless Steel Continuous Band Sealer Machine",
-   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/641882907/TY/NP/VE/120019630/prod-20260907-190155984217958237739558-jpg-500x500.jpeg"
+   "text": "Stainless steel FR-900 continuous band sealer.",
+   "specs": [
+    [
+     "Orientation",
+     "Horizontal"
+    ],
+    [
+     "Mounting Type",
+     "Vertical with Stand"
+    ],
+    [
+     "Brand",
+     "Hualian"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Model",
+     "FR-900"
+    ],
+    [
+     "Max. Pouch Load",
+     "1 to 5 kg"
+    ],
+    [
+     "Sealing Type",
+     "Heat Sealing"
+    ],
+    [
+     "Sealing Speed",
+     "0–12 m/min"
+    ],
+    [
+     "Conveyor Speed",
+     "0 to 12 m/min"
+    ],
+    [
+     "Sealing Width",
+     "10 mm"
+    ],
+    [
+     "Temperature Range",
+     "0 to 300 °C"
+    ],
+    [
+     "Print Option",
+     "Without Printer"
+    ],
+    [
+     "Film Material",
+     "Laminated film, aluminium foil, BOPP, PP, LDPE, HDPE"
+    ],
+    [
+     "Power",
+     "500 W"
+    ],
+    [
+     "Body Material",
+     "Stainless Steel"
+    ],
+    [
+     "Film Thickness",
+     "0.08 mm (80 µm)"
+    ],
+    [
+     "Material Compatibility",
+     "Laminated film, PE film, nylon film, BOPP film, polypropylene (PP), aluminium foil laminate"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Usage Application",
+     "Pouch packing, dry fruits, makhana, spices, flour, snacks"
+    ],
+    [
+     "Features",
+     "Conveyor belt, water cooling, solid ink coding, batch counter, digital temperature controller, adjustable height, vacuum compatible, embossing, nitrogen gas flushing"
+    ],
+    [
+     "Machine Size",
+     "850 × 410 × 320 mm"
+    ],
+    [
+     "Grade",
+     "Premium"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/641882907/TY/NP/VE/120019630/prod-20260907-190155984217958237739558-jpg-1000x1000.jpeg",
+   "price": "₹14,000 / Piece"
   },
   {
    "id": "mini-continuous-band-sealing-machine-for-pouches",
    "range": "pouch-sealing-machines",
    "name": "Mini Continuous Band Sealing Machine For Pouches",
-   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642241279/OQ/VU/MV/120019630/prod-20260908-2158184828219352105158656-jpg-500x500.jpg"
+   "text": "FR-400 band sealer for pouches up to 1 kg.",
+   "specs": [
+    [
+     "Orientation",
+     "Horizontal"
+    ],
+    [
+     "Mounting Type",
+     "Horizontal"
+    ],
+    [
+     "Brand",
+     "Hualian"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Model",
+     "FR-400"
+    ],
+    [
+     "Max. Pouch Load",
+     "Up to 1 kg"
+    ],
+    [
+     "Sealing Type",
+     "Heat Sealing"
+    ],
+    [
+     "Sealing Speed",
+     "0–12 m/min"
+    ],
+    [
+     "Conveyor Speed",
+     "0 to 12 m/min"
+    ],
+    [
+     "Sealing Width",
+     "10 mm"
+    ],
+    [
+     "Temperature Range",
+     "0–300 °C"
+    ],
+    [
+     "Print Option",
+     "Without Printer"
+    ],
+    [
+     "Film Material",
+     "HDPE, aluminium foil, PP, laminated film, LDPE, BOPP"
+    ],
+    [
+     "Power",
+     "500 W"
+    ],
+    [
+     "Body Material",
+     "MS Powder Coated"
+    ],
+    [
+     "Film Thickness",
+     "0.08 mm (80 µm)"
+    ],
+    [
+     "Material Compatibility",
+     "Nylon film, PE film, laminated film, BOPP film, polypropylene (PP), aluminium foil laminate"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Usage Application",
+     "Pouch packing, dry fruits, makhana, flour, snacks, spices"
+    ],
+    [
+     "Features",
+     "Solid ink coding, batch counter, conveyor belt, digital temperature controller, embossing, water cooling, nitrogen gas flushing, adjustable height, vacuum compatible"
+    ],
+    [
+     "Machine Size",
+     "850 × 420 × 360 mm"
+    ],
+    [
+     "Grade",
+     "Premium"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642241279/OQ/VU/MV/120019630/prod-20260908-2158184828219352105158656-jpg-1000x1000.jpg",
+   "price": "₹8,000 / Piece",
+   "about": "Consistent, airtight seals for flexible packaging in food, pharmaceutical and cosmetic industries."
   },
   {
    "id": "band-sealer-machine-nitrogen-ms-horizontal",
    "range": "pouch-sealing-machines",
    "name": "Band Sealer Machine Nitrogen MS Horizontal",
-   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/623057003/ON/AO/MR/120019630/product-jpeg-500x500.jpg"
+   "text": "Horizontal band sealer with gas flushing.",
+   "specs": [
+    [
+     "Orientation",
+     "Horizontal"
+    ],
+    [
+     "Mounting Type",
+     "Horizontal"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Max. Pouch Load",
+     "3 kg"
+    ],
+    [
+     "Brand",
+     "Chhaperia"
+    ],
+    [
+     "Sealing Width",
+     "10 mm"
+    ],
+    [
+     "Sealing Speed",
+     "12 m/min"
+    ],
+    [
+     "Conveyor Speed",
+     "0 to 12 m/min"
+    ],
+    [
+     "Temperature Range",
+     "0 to 300 °C"
+    ],
+    [
+     "Film Material",
+     "Aluminium foil, PP, metallic pouch, BOPP, LDPE, laminated pouch"
+    ],
+    [
+     "Power",
+     "500 W"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ],
+    [
+     "Model Name/Number",
+     "FR-900"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ],
+    [
+     "Features",
+     "Vacuum sealing, coding, gas flushing"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/623057003/ON/AO/MR/120019630/product-jpeg-1000x1000.jpg",
+   "price": "₹8,000 / Piece",
+   "about": "Continuous band sealer with nitrogen flushing, adjustable temperature and conveyor speed, and embossing/printing wheel. Used for snacks, dry fruits, tea, coffee, spices, seeds, pharmaceuticals and chemicals."
   },
   {
    "id": "continuous-band-sealer-gift-packing-labour-job",
    "range": "pouch-sealing-machines",
    "name": "Continuous Band Sealer Gift Packing Labour Job",
-   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/10/650456844/OT/IC/OH/120019630/prod-20261005-1927152826203876269033579-jpg-500x500.jpg"
+   "text": "FR-770 continuous band sealer.",
+   "specs": [
+    [
+     "Orientation",
+     "Horizontal"
+    ],
+    [
+     "Mounting Type",
+     "Horizontal with Stand"
+    ],
+    [
+     "Brand",
+     "Hualian"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Model",
+     "FR-770"
+    ],
+    [
+     "Max. Pouch Load",
+     "Up to 1 kg"
+    ],
+    [
+     "Sealing Type",
+     "Heat Sealing"
+    ],
+    [
+     "Sealing Width",
+     "10 mm"
+    ],
+    [
+     "Temperature Range",
+     "0 to 300 °C"
+    ],
+    [
+     "Print Option",
+     "Without Printer"
+    ],
+    [
+     "Film Material",
+     "LDPE, laminated film, PP, aluminium foil, BOPP, HDPE"
+    ],
+    [
+     "Power",
+     "500 W"
+    ],
+    [
+     "Film Thickness",
+     "0.08 mm (80 µm)"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Material Compatibility",
+     "Laminated film, aluminium foil laminate, nylon film, polypropylene (PP), PE film, BOPP film"
+    ],
+    [
+     "Usage Application",
+     "Makhana, pouch packing, snacks, spices, dry fruits, flour"
+    ],
+    [
+     "Features",
+     "Nitrogen gas flushing, conveyor belt, embossing, vacuum compatible, digital temperature controller, adjustable height, batch counter, solid ink coding, water cooling"
+    ],
+    [
+     "Machine Size",
+     "840 × 380 × 270 mm"
+    ],
+    [
+     "Grade",
+     "Extra Heavy Duty Industrial Grade"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/10/650456844/OT/IC/OH/120019630/prod-20261005-1927152826203876269033579-jpg-1000x1000.jpg",
+   "price": "₹10,000 / Piece",
+   "about": "Heat sealing for packaging bags, with an adjustable conveyor belt for production lines."
   },
   {
    "id": "dgyf-s500a-handheld-heat-induction-sealer",
    "range": "pouch-sealing-machines",
    "name": "DGYF S500A Handheld Heat Induction Sealer",
-   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/622197628/DW/UX/OC/120019630/product-jpeg-500x500.jpg"
+   "text": "Handheld induction sealer for container caps.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Mounting Type",
+     "Handheld"
+    ],
+    [
+     "Machine Type",
+     "Handheld"
+    ],
+    [
+     "Cap Diameter",
+     "20 to 80 mm"
+    ],
+    [
+     "Production Capacity",
+     "20–40 bottles/min"
+    ],
+    [
+     "Output Capacity",
+     "Above 3000 BPH"
+    ],
+    [
+     "Sealing Diameter",
+     "20–130 mm (0.8–5.1 inch)"
+    ],
+    [
+     "Container Material",
+     "PP, Glass, HDPE, PET, ABS"
+    ],
+    [
+     "Voltage",
+     "220 V"
+    ],
+    [
+     "Seal Foil Type",
+     "Induction Wad"
+    ],
+    [
+     "Cooling System",
+     "Air Cooled"
+    ],
+    [
+     "Body Material",
+     "ABS Body"
+    ],
+    [
+     "Model",
+     "DGYF-S500A"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ],
+    [
+     "Max Power",
+     "Up to 500 W"
+    ],
+    [
+     "Control Type",
+     "Analog"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/622197628/DW/UX/OC/120019630/product-jpeg-1000x1000.jpg",
+   "price": "₹10,000 / Piece"
   },
   {
    "id": "l-sealing-machine",
@@ -1334,6 +1739,326 @@
    "name": "Thermal Transfer Overprinter Coding Machine",
    "text": "Listed under Thermal Printer. Ask us for specifications and price.",
    "specs": []
+  },
+  {
+   "id": "induction-sealing-machine-dgyfs-200",
+   "range": "pouch-sealing-machines",
+   "name": "Induction Sealing Machine DGYFS 200",
+   "text": "Table-top induction sealer for tamper-proof liners.",
+   "specs": [
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Mounting Type",
+     "Table Top"
+    ],
+    [
+     "Machine Type",
+     "Table Top"
+    ],
+    [
+     "Cap Diameter",
+     "20 to 120 mm"
+    ],
+    [
+     "Production Capacity",
+     "20–40 bottles/min"
+    ],
+    [
+     "Output Capacity",
+     "500 to 1000 BPH"
+    ],
+    [
+     "Sealing Diameter",
+     "20–100 mm (0.8–3.9 inch)"
+    ],
+    [
+     "Container Material",
+     "ABS, Glass, PP, HDPE, PET"
+    ],
+    [
+     "Voltage",
+     "220 V"
+    ],
+    [
+     "Seal Foil Type",
+     "Induction Wad"
+    ],
+    [
+     "Cooling System",
+     "Air Cooled"
+    ],
+    [
+     "Body Material",
+     "ABS Body"
+    ],
+    [
+     "Model",
+     "SPIS 200"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ],
+    [
+     "Max Power",
+     "Up to 500 W"
+    ],
+    [
+     "Control Type",
+     "Digital"
+    ]
+   ],
+   "price": "₹4,800 / Piece",
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/622629846/QY/EC/LC/120019630/product-jpeg-1000x1000.jpeg",
+   "about": "Compact induction sealer for containers with tamper-proof liners, used in e-commerce packaging, industrial products, food and pharmaceuticals."
+  },
+  {
+   "id": "semi-automatic-strapping-machine",
+   "range": "pouch-sealing-machines",
+   "name": "Semi Automatic Strapping Machine",
+   "text": "PP box strapper for cartons, bundles and parcels.",
+   "specs": [
+    [
+     "Brand",
+     "Swift Pack"
+    ],
+    [
+     "Machine Type",
+     "Box Strapper"
+    ],
+    [
+     "Machine Grade",
+     "Economy"
+    ],
+    [
+     "Strap Width",
+     "12 mm"
+    ],
+    [
+     "Strap Material",
+     "PP"
+    ],
+    [
+     "Machine Tension",
+     "15–45 kg (147–441 N)"
+    ],
+    [
+     "Power Supply",
+     "230 V Single Phase"
+    ],
+    [
+     "Motor Power",
+     "370 W"
+    ],
+    [
+     "Strapping Speed",
+     "1.5 sec/strap"
+    ],
+    [
+     "Machine Capacity",
+     "750 boxes in 8 hours"
+    ],
+    [
+     "Body Material",
+     "Mild Steel"
+    ],
+    [
+     "Mobility",
+     "With Wheels"
+    ],
+    [
+     "Machine Weight",
+     "80 kg"
+    ],
+    [
+     "Application",
+     "Carton, bundles, books, parcel"
+    ]
+   ],
+   "price": "₹28,500 / Piece",
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/622197279/WU/IT/EF/120019630/product-jpeg-1000x1000.jpg",
+   "about": "For corrugated boxes and parcels in food and beverage, pharmaceuticals, FMCG, e-commerce, logistics and warehouses."
+  },
+  {
+   "id": "handheld-heat-shrinkable-cap-sealing-machine",
+   "range": "pouch-sealing-machines",
+   "name": "Handheld Heat Shrinkable Cap Sealing Machine",
+   "text": "Handheld sealer for heat-shrinkable caps.",
+   "specs": [
+    [
+     "Machine Type",
+     "Hand Impulse Sealer"
+    ],
+    [
+     "Sealing Type",
+     "Constant Heat"
+    ],
+    [
+     "Sealing Length",
+     "200 mm (8 inch)"
+    ],
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Operation Mode",
+     "Manual"
+    ],
+    [
+     "Max Seal Length",
+     "300 mm"
+    ],
+    [
+     "Brand",
+     "Sevana"
+    ],
+    [
+     "Mounting Type",
+     "Handheld"
+    ],
+    [
+     "Sealing Width",
+     "12 mm"
+    ],
+    [
+     "Power",
+     "300 W"
+    ],
+    [
+     "Film Material",
+     "LDPE, polyester, aluminium foil, laminated film, HDPE, BOPP"
+    ],
+    [
+     "Body Material",
+     "ABS Body"
+    ],
+    [
+     "Power Source",
+     "Electric and Air"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Temperature Control",
+     "Adjustable"
+    ]
+   ],
+   "price": "₹3,200 / Piece",
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642239302/NG/AA/KK/120019630/prod-20260908-2145087363600571233983722-jpg-1000x1000.jpg",
+   "about": "Handheld heat-shrinkable cap machine with a 304 stainless steel gun head, capacity 300 bottles/hour."
+  },
+  {
+   "id": "fr-900-continuous-band-sealer-machine",
+   "range": "pouch-sealing-machines",
+   "name": "FR-900 Continuous Band Sealer Machine",
+   "text": "FR-900 continuous band sealer with conveyor.",
+   "specs": [
+    [
+     "Orientation",
+     "Horizontal"
+    ],
+    [
+     "Mounting Type",
+     "Vertical with Stand"
+    ],
+    [
+     "Brand",
+     "Darsh Impex India"
+    ],
+    [
+     "Automation Grade",
+     "Automatic"
+    ],
+    [
+     "Model",
+     "FR-900"
+    ],
+    [
+     "Max. Pouch Load",
+     "Up to 1 kg"
+    ],
+    [
+     "Sealing Type",
+     "Heat Sealing"
+    ],
+    [
+     "Sealing Speed",
+     "0–12 m/min"
+    ],
+    [
+     "Conveyor Speed",
+     "0 to 12 m/min"
+    ],
+    [
+     "Sealing Width",
+     "10 mm"
+    ],
+    [
+     "Temperature Range",
+     "0 to 300 °C"
+    ],
+    [
+     "Print Option",
+     "Without Printer"
+    ],
+    [
+     "Film Material",
+     "BOPP, laminated film, aluminium foil, HDPE, LDPE, PP"
+    ],
+    [
+     "Power",
+     "500 W"
+    ],
+    [
+     "Body Material",
+     "MS Powder Coated"
+    ],
+    [
+     "Film Thickness",
+     "0.08 mm (80 µm)"
+    ],
+    [
+     "Phase Type",
+     "Single Phase"
+    ],
+    [
+     "Material Compatibility",
+     "Aluminium foil laminate, BOPP film, PE film, nylon film, laminated film, polypropylene (PP)"
+    ],
+    [
+     "Usage Application",
+     "Makhana, dry fruits, snacks, spices, flour, pouch packing"
+    ],
+    [
+     "Features",
+     "Vacuum compatible, solid ink coding, adjustable height, embossing, water cooling, digital temperature controller, conveyor belt, batch counter, nitrogen gas flushing"
+    ],
+    [
+     "Machine Size",
+     "850 × 410 × 320 mm"
+    ],
+    [
+     "Grade",
+     "Premium"
+    ],
+    [
+     "Warranty",
+     "1 Year"
+    ]
+   ],
+   "price": "₹8,500 / Piece",
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/629948428/TT/YF/YT/120019630/prod-20260729-1507455500120564787684374-jpg-1000x1000.jpg",
+   "about": "Industrial continuous band sealer with conveyor belt, digital temperature controller and emergency stop."
   }
  ],
  "industries": [
