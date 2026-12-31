@@ -131,288 +131,985 @@
    "id": "dual-nozzle-digital-liquid-filling-machine",
    "range": "filling-machines",
    "name": "Dual Nozzle Digital Liquid Filling Machine",
-   "text": "Listed under Filling Machines. Ask us for specifications and price.",
-   "specs": []
+   "text": "Filling machine for your packing line. See the specifications below.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling capacity",
+     "1-5 litre"
+    ],
+    [
+     "Heads",
+     "2"
+    ],
+    [
+     "Filling speed",
+     "20 to 40 bpm"
+    ],
+    [
+     "Mechanism",
+     "Gear pump"
+    ],
+    [
+     "Body material",
+     "SS304"
+    ],
+    [
+     "Suitable for",
+     "Water, Oil, Sanitizer, Milk, Chemicals, Juice, Syrup, Ink"
+    ],
+    [
+     "Display",
+     "Digital"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642326750/XU/HY/PE/120019630/prod-20260909-1108427620916140535926627-jpg-500x500.jpg"
   },
   {
    "id": "automatic-liquid-filling-machine",
    "range": "filling-machines",
    "name": "Automatic Liquid Filling Machine",
-   "text": "Listed under Filling Machines. Ask us for specifications and price.",
-   "specs": []
+   "text": "Filling machine for your packing line. See the specifications below.",
+   "specs": [
+    [
+     "Automation grade",
+     "Automatic"
+    ],
+    [
+     "Machine type",
+     "Volumetric"
+    ],
+    [
+     "Filling type",
+     "Volumetric piston"
+    ],
+    [
+     "Filling capacity",
+     "50-250 ml"
+    ],
+    [
+     "Filling range",
+     "1000 ml"
+    ],
+    [
+     "Heads",
+     "6"
+    ],
+    [
+     "Output",
+     "1001-2000 bottles/hr"
+    ],
+    [
+     "Filling speed",
+     "40 to 60 bpm"
+    ],
+    [
+     "Accuracy",
+     "±2%"
+    ],
+    [
+     "Application",
+     "Food & Dairy, Lubricant Oil, Mineral Water, Agrochemicals/Pesticides, Pharmaceutical/Medical, Beverages, Alcohol, Home Care/Cleaning Chemicals, Paint, Cosmetics & Personal Care, Edible Oil, Juices & Extracts"
+    ],
+    [
+     "Suitable for",
+     "Oil, Lubricant, Syrup, Detergent, Milk, Sanitizer, Shampoo, Juice, Chemicals, Water"
+    ],
+    [
+     "Container type",
+     "Drum, Can, Bottle, Jar, Pouch"
+    ],
+    [
+     "Material",
+     "SS 316, SS 304"
+    ],
+    [
+     "Conveyor",
+     "Slat"
+    ],
+    [
+     "Voltage",
+     "415 V, three phase"
+    ],
+    [
+     "Optional",
+     "Acrylic cabinet, automatic conveyor chain washing"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619739215/RN/HE/QI/120019630/liquid-filling-machine-500x500.jpg"
   },
   {
    "id": "semi-automatic-liquid-filling-machine",
    "range": "filling-machines",
    "name": "Semi Automatic Liquid Filling Machine",
-   "text": "Listed under Filling Machines. Ask us for specifications and price.",
-   "specs": []
+   "text": "Filling machine for your packing line. See the specifications below.",
+   "specs": [
+    [
+     "Operation type",
+     "Table top"
+    ],
+    [
+     "Filling type",
+     "Volumetric"
+    ],
+    [
+     "Filling capacity",
+     "500-1000 ml"
+    ],
+    [
+     "Filling range",
+     "100 ml to 1000 ml"
+    ],
+    [
+     "Production capacity",
+     "20-40 BPM (1200-2400 bottles/hr)"
+    ],
+    [
+     "Heads",
+     "2"
+    ],
+    [
+     "Accuracy",
+     "±2%"
+    ],
+    [
+     "Drive type",
+     "Servo driven"
+    ],
+    [
+     "Suitable for",
+     "Oil, Lubricant, Syrup, Detergent, Milk, Sanitizer, Shampoo, Juice, Chemicals, Water"
+    ],
+    [
+     "Container type",
+     "Tube, Pouch, Can, Bottle, Jar"
+    ],
+    [
+     "Body material",
+     "SS304"
+    ],
+    [
+     "Air pressure",
+     "4 bar"
+    ],
+    [
+     "Phase",
+     "Single phase"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/8/639735639/RO/IU/ED/120019630/semi-automatic-liquid-filling-machin-500x500.jpg"
   },
   {
    "id": "fully-automatic-liquid-filling-machine",
    "range": "filling-machines",
    "name": "Fully Automatic Liquid Filling Machine",
-   "text": "Listed under Filling Machines. Ask us for specifications and price.",
-   "specs": []
+   "text": "Filling machine for your packing line. See the specifications below.",
+   "specs": [
+    [
+     "Automation grade",
+     "Fully automatic"
+    ],
+    [
+     "Filling type",
+     "Volumetric piston"
+    ],
+    [
+     "Filling capacity",
+     "50-250 ml"
+    ],
+    [
+     "Filling range",
+     "100 ml to 1000 ml"
+    ],
+    [
+     "Heads",
+     "4"
+    ],
+    [
+     "Output",
+     "1001-2000 bottles/hr"
+    ],
+    [
+     "Filling speed",
+     "60 to 100 bpm"
+    ],
+    [
+     "Accuracy",
+     "±2%"
+    ],
+    [
+     "Application",
+     "Food & Dairy, Lubricant Oil, Mineral Water, Agrochemicals/Pesticides, Pharmaceutical/Medical, Beverages, Alcohol, Home Care/Cleaning Chemicals, Paint, Cosmetics & Personal Care, Edible Oil, Juices & Extracts"
+    ],
+    [
+     "Container type",
+     "Jar, Can, Bottle, Bucket, Drum, Pouch"
+    ],
+    [
+     "Body material",
+     "SS316"
+    ],
+    [
+     "Conveyor",
+     "Belt"
+    ],
+    [
+     "Voltage",
+     "415 V, three phase"
+    ],
+    [
+     "Optional",
+     "Acrylic cabinet, nitrogen flushing, conveyor cover, chain washing, in-built pre-inspection"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/6/617805255/VQ/YK/WZ/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "powder-filling-machine",
    "range": "filling-machines",
    "name": "Powder Filling Machine",
-   "text": "Listed under Filling Machines. Ask us for specifications and price.",
-   "specs": []
+   "text": "Filling machine for your packing line. See the specifications below.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling speed",
+     "10-20 packs/min"
+    ],
+    [
+     "Head type",
+     "Single head"
+    ],
+    [
+     "Filling range",
+     "100-1000 g"
+    ],
+    [
+     "Accuracy",
+     "±2%"
+    ],
+    [
+     "Container type",
+     "Pouch, Bottle, Jar, Bag, Tin, Drum, Sachet"
+    ],
+    [
+     "Power load",
+     "3 kW"
+    ],
+    [
+     "Control system",
+     "PLC with HMI"
+    ],
+    [
+     "Material",
+     "Stainless steel"
+    ],
+    [
+     "Contact material",
+     "SS304 and SS316"
+    ],
+    [
+     "Sealing type",
+     "Center seal"
+    ],
+    [
+     "Phase",
+     "Three phase"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620624496/FE/TG/FX/120019630/powder-filling-machine-500x500.jpg"
+  },
+  {
+   "id": "automatic-linear-liquid-filling-machine",
+   "range": "filling-machines",
+   "name": "Automatic Linear Liquid Filling Machine",
+   "text": "Six-head volumetric piston filling line.",
+   "specs": [
+    [
+     "Automation grade",
+     "Automatic"
+    ],
+    [
+     "Machine type",
+     "Volumetric"
+    ],
+    [
+     "Filling system",
+     "Volumetric piston"
+    ],
+    [
+     "Filling range",
+     "10 ml to 100 ml"
+    ],
+    [
+     "Filling heads",
+     "6"
+    ],
+    [
+     "Output speed",
+     "60-100 BPM"
+    ],
+    [
+     "Filling speed",
+     "150 bpm"
+    ],
+    [
+     "Accuracy",
+     "±0.5%"
+    ],
+    [
+     "Filling material",
+     "Toilet Cleaner, Pesticides, Juice, Pharmaceuticals, Shampoo, Industrial Chemicals, Edible Oil, Honey, Water, Cosmetics, Syrup, Hand Sanitizer"
+    ],
+    [
+     "Suitable for",
+     "Oil, Lubricant, Syrup, Detergent, Milk, Sanitizer, Shampoo, Juice, Chemicals, Water"
+    ],
+    [
+     "Container type",
+     "Bottle, Bucket, Can, Jar"
+    ],
+    [
+     "Contact parts",
+     "SS 304"
+    ],
+    [
+     "Control system",
+     "VFD (speed controller)"
+    ],
+    [
+     "Drive type",
+     "AC variable frequency drive"
+    ],
+    [
+     "Brand",
+     "Fitpack"
+    ],
+    [
+     "Machine weight",
+     "1050 kg"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619696746/XR/LK/UF/120019630/liquid-filling-machine-line-500x500.png"
+  },
+  {
+   "id": "lt130-liquid-filler",
+   "range": "filling-machines",
+   "name": "LT130 Liquid Filler",
+   "text": "Compact semi automatic digital filler for free-flowing liquids.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling range",
+     "500 ml to 5000 ml"
+    ],
+    [
+     "Filling heads",
+     "1"
+    ],
+    [
+     "Filling system",
+     "Gear pump"
+    ],
+    [
+     "Output speed",
+     "20-40 BPM"
+    ],
+    [
+     "Filling material",
+     "Toilet Cleaner, Pesticides, Juice, Pharmaceuticals, Shampoo, Industrial Chemicals, Edible Oil, Honey, Water, Cosmetics, Syrup, Hand Sanitizer"
+    ],
+    [
+     "Suitable for",
+     "Oil, Lubricant, Syrup, Detergent, Milk, Sanitizer, Shampoo, Juice, Chemicals, Water"
+    ],
+    [
+     "Body material",
+     "SS with MS frame"
+    ],
+    [
+     "Control system",
+     "PLC"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/624578210/RO/UE/YR/120019630/product-jpeg-500x500.jpg"
+  },
+  {
+   "id": "semi-automatic-powder-filling-machine",
+   "range": "filling-machines",
+   "name": "Semi Automatic Powder Filling Machine",
+   "text": "Single-head auger powder filler.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling mechanism",
+     "Auger filler"
+    ],
+    [
+     "Filling speed",
+     "20-40 packs/min"
+    ],
+    [
+     "Head type",
+     "Single head"
+    ],
+    [
+     "Filling range",
+     "100-1000 g"
+    ],
+    [
+     "Accuracy",
+     "±2%"
+    ],
+    [
+     "Container type",
+     "Pouch, Bottle, Bag, Jar, Sachet, Tin, Drum"
+    ],
+    [
+     "Power load",
+     "3 kW"
+    ],
+    [
+     "Control system",
+     "PLC with HMI"
+    ],
+    [
+     "Material",
+     "Stainless steel"
+    ],
+    [
+     "Contact material",
+     "SS304"
+    ],
+    [
+     "Sealing type",
+     "Center seal"
+    ],
+    [
+     "Phase",
+     "Single phase"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621555357/KP/RY/HF/120019630/product-jpeg-500x500.jpeg"
+  },
+  {
+   "id": "automatic-rotary-tube-filling-sealing-machine",
+   "range": "filling-machines",
+   "name": "Automatic Rotary Tube Filling Sealing Machine",
+   "text": "Fills and seals plastic and laminated tubes.",
+   "specs": [
+    [
+     "Tube material",
+     "Plastic, laminated"
+    ],
+    [
+     "Filling range",
+     "10-50 ml"
+    ],
+    [
+     "Production speed",
+     "40-60 tubes/min"
+    ],
+    [
+     "Sealing type",
+     "Hot air"
+    ],
+    [
+     "Suitable for",
+     "Grease, Ointment, Gel, Cream, Toothpaste, Adhesive"
+    ],
+    [
+     "Tube diameter",
+     "19-50 mm"
+    ],
+    [
+     "Hopper capacity",
+     "40 L"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642443649/CT/ZB/NT/120019630/prod-20260909-1509599171196338551073662-jpg-500x500.jpg"
+  },
+  {
+   "id": "paste-filling-machine",
+   "range": "filling-machines",
+   "name": "Paste Filling Machine",
+   "text": "Pneumatic piston filler for pastes and creams.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling type",
+     "Piston filler"
+    ],
+    [
+     "Filling capacity",
+     "10-100 g"
+    ],
+    [
+     "Filling volume",
+     "1000 ml"
+    ],
+    [
+     "Heads",
+     "1"
+    ],
+    [
+     "Production capacity",
+     "20-40 bottles/min"
+    ],
+    [
+     "Accuracy",
+     "±2%"
+    ],
+    [
+     "Drive type",
+     "Pneumatic"
+    ],
+    [
+     "Application",
+     "Gels, Cosmetic Cream/Lotion, Jams & Jellies, Adhesive/Sealant, Pharmaceutical Ointment, Mehendi (Henna), Chemical Paste, Food Paste, Grease/Lubricant, Sauces & Ketchup"
+    ],
+    [
+     "Packaging type",
+     "Bottle"
+    ],
+    [
+     "Material",
+     "SS 304"
+    ],
+    [
+     "Features",
+     "Jacketed hopper, foot pedal control"
+    ],
+    [
+     "Nozzle",
+     "Single"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620625167/OO/AZ/UV/120019630/paste-filling-machine-500x500.jpg"
+  },
+  {
+   "id": "stainless-steel-pneumatic-liquid-paste-filling-machine",
+   "range": "filling-machines",
+   "name": "Stainless Steel Pneumatic Liquid Paste Filling Machine",
+   "text": "Pneumatic piston filler for liquids and pastes.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling type",
+     "Piston filler"
+    ],
+    [
+     "Filling capacity",
+     "5-50 g"
+    ],
+    [
+     "Filling volume",
+     "10-100 ml"
+    ],
+    [
+     "Heads",
+     "1"
+    ],
+    [
+     "Production capacity",
+     "20-40 bottles/min"
+    ],
+    [
+     "Accuracy",
+     "±0.2%"
+    ],
+    [
+     "Drive type",
+     "Pneumatic"
+    ],
+    [
+     "Application",
+     "Gels, Cosmetic Cream/Lotion, Jams & Jellies, Adhesive/Sealant, Pharmaceutical Ointment, Mehendi (Henna), Chemical Paste, Food Paste, Grease/Lubricant, Sauces & Ketchup"
+    ],
+    [
+     "Packaging type",
+     "Bottle"
+    ],
+    [
+     "Material",
+     "SS 304"
+    ],
+    [
+     "Features",
+     "Jacketed hopper, foot pedal control"
+    ],
+    [
+     "Nozzle",
+     "Single"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/641943722/DS/RK/II/120019630/prod-20260908-09100256686723940876878-jpg-500x500.jpg"
+  },
+  {
+   "id": "semi-automatic-paste-filling-machine",
+   "range": "filling-machines",
+   "name": "Semi Automatic Paste Filling Machine",
+   "text": "Piston filler for thick and viscous products.",
+   "specs": [
+    [
+     "Automation grade",
+     "Semi automatic"
+    ],
+    [
+     "Filling mechanism",
+     "Piston"
+    ],
+    [
+     "Filling capacity",
+     "50-500 ml (50-500 g)"
+    ],
+    [
+     "Filling volume",
+     "100-1000 ml"
+    ],
+    [
+     "Heads",
+     "1"
+    ],
+    [
+     "Packing speed",
+     "10-20 bottles/min"
+    ],
+    [
+     "Accuracy",
+     "0.2%"
+    ],
+    [
+     "Drive type",
+     "Pneumatic"
+    ],
+    [
+     "Application",
+     "Gels, Cosmetic Cream/Lotion, Jams & Jellies, Adhesive/Sealant, Pharmaceutical Ointment, Mehendi (Henna), Chemical Paste, Food Paste, Grease/Lubricant, Sauces & Ketchup"
+    ],
+    [
+     "Packaging type",
+     "Jar"
+    ],
+    [
+     "Material",
+     "SS 304"
+    ],
+    [
+     "Features",
+     "Jacketed hopper"
+    ],
+    [
+     "Nozzle",
+     "Single"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661977369/RB/BY/VH/120019630/semi-automatic-paste-filling-machine-500x500.jpg"
   },
   {
    "id": "stainless-steel-continuous-band-sealer-machine",
    "range": "pouch-sealing-machines",
    "name": "Stainless Steel Continuous Band Sealer Machine",
    "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/641882907/TY/NP/VE/120019630/prod-20260907-190155984217958237739558-jpg-500x500.jpeg"
   },
   {
    "id": "mini-continuous-band-sealing-machine-for-pouches",
    "range": "pouch-sealing-machines",
    "name": "Mini Continuous Band Sealing Machine For Pouches",
    "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/642241279/OQ/VU/MV/120019630/prod-20260908-2158184828219352105158656-jpg-500x500.jpg"
   },
   {
    "id": "band-sealer-machine-nitrogen-ms-horizontal",
    "range": "pouch-sealing-machines",
    "name": "Band Sealer Machine Nitrogen MS Horizontal",
    "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/623057003/ON/AO/MR/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "continuous-band-sealer-gift-packing-labour-job",
    "range": "pouch-sealing-machines",
    "name": "Continuous Band Sealer Gift Packing Labour Job",
    "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/10/650456844/OT/IC/OH/120019630/prod-20261005-1927152826203876269033579-jpg-500x500.jpg"
   },
   {
    "id": "dgyf-s500a-handheld-heat-induction-sealer",
    "range": "pouch-sealing-machines",
    "name": "DGYF S500A Handheld Heat Induction Sealer",
    "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/622197628/DW/UX/OC/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "l-sealing-machine",
    "range": "sealing-machines",
    "name": "L Sealing Machine",
    "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620631106/YL/SK/GJ/120019630/l-sealing-machine-500x500.jpg"
   },
   {
    "id": "foil-sealing-machine",
    "range": "sealing-machines",
    "name": "Foil Sealing Machine",
    "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620627825/UY/OG/CJ/120019630/foil-sealing-machine-500x500.jpg"
   },
   {
    "id": "nitrogen-flushing-band-sealing-machine",
    "range": "sealing-machines",
    "name": "Nitrogen Flushing Band Sealing Machine",
    "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620629606/IJ/EJ/WE/120019630/band-sealer-machine-with-nitrogen-flushing-500x500.png"
   },
   {
    "id": "foot-operated-tube-sealing-machine",
    "range": "sealing-machines",
    "name": "Foot Operated Tube Sealing Machine",
    "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621983875/AX/RN/SQ/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "induction-sealing-machine",
    "range": "sealing-machines",
    "name": "Induction Sealing Machine",
    "text": "Listed under Sealing Machines. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619702931/UR/KA/QJ/120019630/induction-sealing-machine-500x500.jpg"
   },
   {
    "id": "teflon-belt-for-band-sealer",
    "range": "band-sealer-teflon-belt",
    "name": "Teflon Belt For Band Sealer",
    "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/8/637707363/IE/IF/HO/120019630/prod-20260823-1552168805257545659073169-jpg-500x500.jpg"
   },
   {
    "id": "teflon-belt-for-band-sealer-mb-410-5",
    "range": "band-sealer-teflon-belt",
    "name": "Teflon Belt For Band Sealer MB-410-5",
    "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/8/637707989/ZS/MF/PR/120019630/prod-20260823-1556268593726903114726154-jpg-500x500.jpg"
   },
   {
    "id": "band-sealing-machine-belt",
    "range": "band-sealer-teflon-belt",
    "name": "Band Sealing Machine Belt",
    "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/623045561/CT/LY/PD/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "teflon-belt",
    "range": "band-sealer-teflon-belt",
    "name": "Teflon Belt",
    "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/622017472/YJ/XN/VT/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "l-sealer-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "L Sealer Tunnel Machine",
    "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619720661/MV/MV/MM/120019630/l-sealer-tunnel-machine-500x500.jpg"
   },
   {
    "id": "mini-shrink-wrap-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "Mini Shrink Wrap Tunnel Machine",
    "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661980056/WA/XC/DI/120019630/mini-shrink-wrap-tunnel-machine-500x500.jpg"
   },
   {
    "id": "l-sealing-online-shrink-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "L Sealing Online Shrink Tunnel Machine",
    "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620630505/UA/TW/PJ/120019630/l-sealing-with-online-shrink-tunnel-500x500.jpg"
   },
   {
    "id": "l-sealing-shrink-tunnel-machine",
    "range": "shrink-tunnel",
    "name": "L Sealing Shrink Tunnel Machine",
    "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2021/3/PB/UU/DD/120019630/1615885749233-jpg-500x500.jpg"
   },
   {
    "id": "shrink-wrapping-l-type-machines-service",
    "range": "shrink-tunnel",
    "name": "Shrink Wrapping L Type Machines Service",
    "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/645028225/RJ/EB/RG/120019630/product-500x500.jpg"
   },
   {
    "id": "shrink-wrapping-machine",
    "range": "wrapping-machine",
    "name": "Shrink Wrapping Machine",
    "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620629974/XJ/UL/XO/120019630/shrink-wrapping-machine-500x500.png"
   },
   {
    "id": "automatic-shrink-wrapping-and-packaging-machine",
    "range": "wrapping-machine",
    "name": "Automatic Shrink Wrapping And Packaging Machine",
    "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661693048/NO/FF/OY/120019630/automatic-shrink-wrapping-and-packaging-machine-500x500.jpg"
   },
   {
    "id": "flow-wrapping-machine",
    "range": "wrapping-machine",
    "name": "Flow Wrapping Machine",
    "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/12/676374954/QK/GF/NX/120019630/prod-20261230-1440326177302566592034541-jpg-500x500.jpg"
   },
   {
    "id": "stretch-wrapping-machine",
    "range": "wrapping-machine",
    "name": "Stretch Wrapping Machine",
    "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648820/FF/MT/XW/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "handheld-inkjet-coding-machine",
    "range": "handheld-inkjet-printer",
    "name": "Handheld Inkjet Coding Machine",
    "text": "Listed under Handheld Inkjet Printer. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/9/646820303/GJ/TB/CV/120019630/prod-20260923-1645542276457688832794612-jpg-500x500.jpg"
   },
   {
    "id": "handheld-portable-industrial-inkjet-coding-printer",
    "range": "handheld-inkjet-printer",
    "name": "Handheld Portable Industrial Inkjet Coding Printer",
    "text": "Listed under Handheld Inkjet Printer. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/630288500/IU/BB/BT/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "oval-bottle-labeling-machine",
    "range": "labeling-machine",
    "name": "Oval Bottle Labeling Machine",
    "text": "Listed under Labeling Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619731529/FB/ZI/LP/120019630/bottle-labeling-machine-500x500.jpg"
   },
   {
    "id": "round-bottle-labeling-machine",
    "range": "labeling-machine",
    "name": "Round Bottle Labeling Machine",
    "text": "Listed under Labeling Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619728113/UE/HD/NH/120019630/round-bottle-labeling-machine-500x500.jpg"
   },
   {
    "id": "tij-inkjet-machine-printer",
    "range": "ink-jet-printer",
    "name": "TIJ Inkjet Machine Printer",
    "text": "Listed under Ink Jet Printer. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620628189/BH/GK/AR/120019630/tij-inkjet-printer-machine-500x500.jpg"
   },
   {
    "id": "12-7mm-handy-inkjet-printer",
    "range": "ink-jet-printer",
    "name": "12.7mm Handy Inkjet Printer",
    "text": "Listed under Ink Jet Printer. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620634415/TN/EX/RS/120019630/handy-inkjet-printer-500x500.jpg"
   },
   {
    "id": "tij-batch-coding-machine",
    "range": "coding-machine",
    "name": "TIJ Batch Coding Machine",
    "text": "Listed under Coding Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619761912/RM/HM/LS/120019630/tij-batch-coding-machine-500x500.jpg"
   },
   {
    "id": "online-batch-coding-machine",
    "range": "coding-machine",
    "name": "Online Batch Coding Machine",
    "text": "Listed under Coding Machine. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621903255/PB/IR/KF/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "ultrasonic-tubes-sealing-machine",
    "range": "tube-sealing",
    "name": "Ultrasonic Tubes Sealing Machine",
    "text": "Listed under Tube Sealing. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661985287/YH/BA/RY/120019630/ultrasonic-tubes-sealing-machine-500x500.png"
   },
   {
    "id": "automatic-l-sealer-machine",
    "range": "tube-sealing",
    "name": "Automatic L Sealer Machine",
    "text": "Listed under Tube Sealing. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621902547/SP/AH/VF/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "tube-sealer-machine",
    "range": "tube-sealing",
    "name": "Tube Sealer Machine",
    "text": "Listed under Tube Sealing. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/621902234/IJ/EX/TP/120019630/product-jpeg-500x500.jpg"
   },
   {
    "id": "bottle-capping-machine",
    "range": "bottling-plant",
    "name": "Bottle Capping Machine",
    "text": "Listed under Bottling Plant. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/619743104/IA/KT/HT/120019630/bottle-capping-machine-500x500.jpg"
   },
   {
    "id": "handheld-electric-bottle-capping-machine",
    "range": "bottling-plant",
    "name": "Handheld Electric Bottle Capping Machine",
    "text": "Listed under Bottling Plant. Ask us for specifications and price.",
-   "specs": []
+   "specs": [],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661421335/DH/DU/HM/120019630/product-jpeg-99-500x500.jpg"
   },
   {
    "id": "dz260d-vacuum-packaging-machine",

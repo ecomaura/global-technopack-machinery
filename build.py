@@ -21,6 +21,8 @@ def ph(name, up, key):
     for x in ("jpg","png","webp"):
         if pathlib.Path(f"images/{key}.{x}").exists():
             return f'<div class="ph"><img src="{up}images/{key}.{x}?v={V}" alt="{e(name)}" loading="lazy"></div>'
+    url = next((p["image"] for p in P if p["id"] == key and p.get("image")), None)
+    if url: return f'<div class="ph"><img src="{e(url)}" alt="{e(name)}" loading="lazy" referrerpolicy="no-referrer"></div>'
     return f'<div class="ph">{icon("image")}<span>{e(name)}</span></div>'
 def has(key): return any(pathlib.Path(f"images/{key}.{x}").exists() for x in ("jpg","png","webp"))
 def head(tag, title, text=""):
