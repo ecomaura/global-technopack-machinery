@@ -1,167 +1,559 @@
 {
  "ranges": [
   {
-   "id": "coding",
-   "name": "Coding & Printing",
-   "text": "Batch, date and MRP coding for labels, cartons and pouches."
+   "id": "filling-machines",
+   "name": "Filling Machines",
+   "text": ""
   },
   {
-   "id": "mixing",
-   "name": "Mixing & Homogenizing",
-   "text": "Double cone blenders, homogenizers and industrial stirrers."
+   "id": "pouch-sealing-machines",
+   "name": "Pouch Sealing Machines",
+   "text": ""
   },
   {
-   "id": "filling",
-   "name": "Filling & Sealing",
-   "text": "Liquid, paste, tube and capsule filling, plus cap and tube sealing."
+   "id": "sealing-machines",
+   "name": "Sealing Machines",
+   "text": ""
   },
   {
-   "id": "filtration",
-   "name": "Filtration & Labelling",
-   "text": "Filter presses, labelling and label gumming machines."
+   "id": "band-sealer-teflon-belt",
+   "name": "Band Sealer Teflon Belt",
+   "text": ""
+  },
+  {
+   "id": "shrink-tunnel",
+   "name": "Shrink Tunnel",
+   "text": ""
+  },
+  {
+   "id": "wrapping-machine",
+   "name": "Wrapping Machine",
+   "text": ""
+  },
+  {
+   "id": "handheld-inkjet-printer",
+   "name": "Handheld Inkjet Printer",
+   "text": ""
+  },
+  {
+   "id": "labeling-machine",
+   "name": "Labeling Machine",
+   "text": ""
+  },
+  {
+   "id": "ink-jet-printer",
+   "name": "Ink Jet Printer",
+   "text": ""
+  },
+  {
+   "id": "coding-machine",
+   "name": "Coding Machine",
+   "text": ""
+  },
+  {
+   "id": "tube-sealing",
+   "name": "Tube Sealing",
+   "text": ""
+  },
+  {
+   "id": "bottling-plant",
+   "name": "Bottling Plant",
+   "text": ""
+  },
+  {
+   "id": "vacuum-packing-machine",
+   "name": "Vacuum Packing Machine",
+   "text": ""
+  },
+  {
+   "id": "capping-machine",
+   "name": "Capping Machine",
+   "text": ""
+  },
+  {
+   "id": "induction-sealing-wads-and-epe-liners",
+   "name": "Induction Sealing Wads And EPE Liners",
+   "text": ""
+  },
+  {
+   "id": "packaging-machines-repair-service",
+   "name": "Packaging Machines Repair Service",
+   "text": ""
+  },
+  {
+   "id": "pallet-machines",
+   "name": "Pallet Machines",
+   "text": ""
+  },
+  {
+   "id": "packaging-machine",
+   "name": "Packaging Machine",
+   "text": ""
+  },
+  {
+   "id": "ultrasonic-sewing-machine",
+   "name": "Ultrasonic Sewing Machine",
+   "text": ""
+  },
+  {
+   "id": "packing-machine",
+   "name": "Packing Machine",
+   "text": ""
+  },
+  {
+   "id": "zero-hold-up-filter-press",
+   "name": "Zero Hold Up Filter Press",
+   "text": ""
+  },
+  {
+   "id": "manual-capsule-filling-machine",
+   "name": "Manual Capsule Filling Machine",
+   "text": ""
+  },
+  {
+   "id": "capsule-0-00-000",
+   "name": "Capsule 0,00,000",
+   "text": ""
+  },
+  {
+   "id": "tube-filling-machine",
+   "name": "Tube Filling Machine",
+   "text": ""
+  },
+  {
+   "id": "thermal-printer",
+   "name": "Thermal Printer",
+   "text": ""
   }
  ],
  "products": [
   {
-   "id": "batch-printing",
-   "range": "coding",
-   "name": "Batch Printing Machine",
-   "text": "Automatic, semi-automatic and manual batch coding.",
+   "id": "dual-nozzle-digital-liquid-filling-machine",
+   "range": "filling-machines",
+   "name": "Dual Nozzle Digital Liquid Filling Machine",
+   "text": "Listed under Filling Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "tube-crimp",
-   "range": "coding",
-   "name": "Tube Crimping & Coding Machine",
-   "text": "Closes tubes and codes them in one operation.",
+   "id": "automatic-liquid-filling-machine",
+   "range": "filling-machines",
+   "name": "Automatic Liquid Filling Machine",
+   "text": "Listed under Filling Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "double-cone",
-   "range": "mixing",
-   "name": "Double Cone Blender",
-   "text": "Homogeneous mixing of dry powders and granules.",
-   "specs": [
-    [
-     "Contact parts",
-     "SS304; SS316 on request"
-    ],
-    [
-     "Capacity",
-     "10 to 500 litres or more"
-    ],
-    [
-     "Fill level",
-     "Two-thirds of cone volume"
-    ],
-    [
-     "Uses",
-     "Pharma, food, chemical, cosmetics"
-    ]
-   ]
-  },
-  {
-   "id": "homogenizer",
-   "range": "mixing",
-   "name": "Industrial Homogenizer",
-   "text": "Pressure and inline homogenizers.",
+   "id": "semi-automatic-liquid-filling-machine",
+   "range": "filling-machines",
+   "name": "Semi Automatic Liquid Filling Machine",
+   "text": "Listed under Filling Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "v-blender",
-   "range": "mixing",
-   "name": "V Blender & Ribbon Blender",
-   "text": "Blenders for dry and semi-dry materials.",
+   "id": "fully-automatic-liquid-filling-machine",
+   "range": "filling-machines",
+   "name": "Fully Automatic Liquid Filling Machine",
+   "text": "Listed under Filling Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "liquid-filler",
-   "range": "filling",
-   "name": "Liquid Filling Machine",
-   "text": "Filling of free-flowing liquids in any shape of container.",
-   "specs": [
-    [
-     "Filling range",
-     "5 ml to 1500 ml (with different syringes)"
-    ],
-    [
-     "Speed",
-     "300 to 1500 fills per hour"
-    ],
-    [
-     "Body",
-     "MS, covered with SS sheet"
-    ]
-   ]
-  },
-  {
-   "id": "tube-filler",
-   "range": "filling",
-   "name": "Automatic Tube Filling Machine",
-   "text": "Fills, seals and codes laminate, plastic and aluminium tubes.",
+   "id": "powder-filling-machine",
+   "range": "filling-machines",
+   "name": "Powder Filling Machine",
+   "text": "Listed under Filling Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "capsule-filler",
-   "range": "filling",
-   "name": "Capsule Filling Machine",
-   "text": "Manual and semi-automatic capsule filling.",
+   "id": "stainless-steel-continuous-band-sealer-machine",
+   "range": "pouch-sealing-machines",
+   "name": "Stainless Steel Continuous Band Sealer Machine",
+   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "cap-sealer",
-   "range": "filling",
-   "name": "Cap Sealing Machine",
-   "text": "ROPP, induction and automatic cap sealing.",
+   "id": "mini-continuous-band-sealing-machine-for-pouches",
+   "range": "pouch-sealing-machines",
+   "name": "Mini Continuous Band Sealing Machine For Pouches",
+   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "filter-press",
-   "range": "filtration",
-   "name": "Filter Press",
-   "text": "Heavy duty and zero hold-up models.",
-   "specs": [
-    [
-     "Sizes",
-     "8x6, 14x10 and 18x15"
-    ]
-   ]
-  },
-  {
-   "id": "labelling",
-   "range": "filtration",
-   "name": "Labelling Machine",
-   "text": "Hand operated, semi-automatic and automatic labelling.",
+   "id": "band-sealer-machine-nitrogen-ms-horizontal",
+   "range": "pouch-sealing-machines",
+   "name": "Band Sealer Machine Nitrogen MS Horizontal",
+   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
    "specs": []
   },
   {
-   "id": "gumming",
-   "range": "filtration",
-   "name": "Label Gumming Machine",
-   "text": "Applies gum to paper labels before application.",
+   "id": "continuous-band-sealer-gift-packing-labour-job",
+   "range": "pouch-sealing-machines",
+   "name": "Continuous Band Sealer Gift Packing Labour Job",
+   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "dgyf-s500a-handheld-heat-induction-sealer",
+   "range": "pouch-sealing-machines",
+   "name": "DGYF S500A Handheld Heat Induction Sealer",
+   "text": "Listed under Pouch Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "l-sealing-machine",
+   "range": "sealing-machines",
+   "name": "L Sealing Machine",
+   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "foil-sealing-machine",
+   "range": "sealing-machines",
+   "name": "Foil Sealing Machine",
+   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "nitrogen-flushing-band-sealing-machine",
+   "range": "sealing-machines",
+   "name": "Nitrogen Flushing Band Sealing Machine",
+   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "foot-operated-tube-sealing-machine",
+   "range": "sealing-machines",
+   "name": "Foot Operated Tube Sealing Machine",
+   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "induction-sealing-machine",
+   "range": "sealing-machines",
+   "name": "Induction Sealing Machine",
+   "text": "Listed under Sealing Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "teflon-belt-for-band-sealer",
+   "range": "band-sealer-teflon-belt",
+   "name": "Teflon Belt For Band Sealer",
+   "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "teflon-belt-for-band-sealer-mb-410-5",
+   "range": "band-sealer-teflon-belt",
+   "name": "Teflon Belt For Band Sealer MB-410-5",
+   "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "band-sealing-machine-belt",
+   "range": "band-sealer-teflon-belt",
+   "name": "Band Sealing Machine Belt",
+   "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "teflon-belt",
+   "range": "band-sealer-teflon-belt",
+   "name": "Teflon Belt",
+   "text": "Listed under Band Sealer Teflon Belt. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "l-sealer-tunnel-machine",
+   "range": "shrink-tunnel",
+   "name": "L Sealer Tunnel Machine",
+   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "mini-shrink-wrap-tunnel-machine",
+   "range": "shrink-tunnel",
+   "name": "Mini Shrink Wrap Tunnel Machine",
+   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "l-sealing-online-shrink-tunnel-machine",
+   "range": "shrink-tunnel",
+   "name": "L Sealing Online Shrink Tunnel Machine",
+   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "l-sealing-shrink-tunnel-machine",
+   "range": "shrink-tunnel",
+   "name": "L Sealing Shrink Tunnel Machine",
+   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "shrink-wrapping-l-type-machines-service",
+   "range": "shrink-tunnel",
+   "name": "Shrink Wrapping L Type Machines Service",
+   "text": "Listed under Shrink Tunnel. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "shrink-wrapping-machine",
+   "range": "wrapping-machine",
+   "name": "Shrink Wrapping Machine",
+   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "automatic-shrink-wrapping-and-packaging-machine",
+   "range": "wrapping-machine",
+   "name": "Automatic Shrink Wrapping And Packaging Machine",
+   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "flow-wrapping-machine",
+   "range": "wrapping-machine",
+   "name": "Flow Wrapping Machine",
+   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "stretch-wrapping-machine",
+   "range": "wrapping-machine",
+   "name": "Stretch Wrapping Machine",
+   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "handheld-inkjet-coding-machine",
+   "range": "handheld-inkjet-printer",
+   "name": "Handheld Inkjet Coding Machine",
+   "text": "Listed under Handheld Inkjet Printer. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "handheld-portable-industrial-inkjet-coding-printer",
+   "range": "handheld-inkjet-printer",
+   "name": "Handheld Portable Industrial Inkjet Coding Printer",
+   "text": "Listed under Handheld Inkjet Printer. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "oval-bottle-labeling-machine",
+   "range": "labeling-machine",
+   "name": "Oval Bottle Labeling Machine",
+   "text": "Listed under Labeling Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "round-bottle-labeling-machine",
+   "range": "labeling-machine",
+   "name": "Round Bottle Labeling Machine",
+   "text": "Listed under Labeling Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "tij-inkjet-machine-printer",
+   "range": "ink-jet-printer",
+   "name": "TIJ Inkjet Machine Printer",
+   "text": "Listed under Ink Jet Printer. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "12-7mm-handy-inkjet-printer",
+   "range": "ink-jet-printer",
+   "name": "12.7mm Handy Inkjet Printer",
+   "text": "Listed under Ink Jet Printer. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "tij-batch-coding-machine",
+   "range": "coding-machine",
+   "name": "TIJ Batch Coding Machine",
+   "text": "Listed under Coding Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "online-batch-coding-machine",
+   "range": "coding-machine",
+   "name": "Online Batch Coding Machine",
+   "text": "Listed under Coding Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "ultrasonic-tubes-sealing-machine",
+   "range": "tube-sealing",
+   "name": "Ultrasonic Tubes Sealing Machine",
+   "text": "Listed under Tube Sealing. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "automatic-l-sealer-machine",
+   "range": "tube-sealing",
+   "name": "Automatic L Sealer Machine",
+   "text": "Listed under Tube Sealing. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "tube-sealer-machine",
+   "range": "tube-sealing",
+   "name": "Tube Sealer Machine",
+   "text": "Listed under Tube Sealing. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "bottle-capping-machine",
+   "range": "bottling-plant",
+   "name": "Bottle Capping Machine",
+   "text": "Listed under Bottling Plant. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "handheld-electric-bottle-capping-machine",
+   "range": "bottling-plant",
+   "name": "Handheld Electric Bottle Capping Machine",
+   "text": "Listed under Bottling Plant. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "dz260d-vacuum-packaging-machine",
+   "range": "vacuum-packing-machine",
+   "name": "DZ260D Vacuum Packaging Machine",
+   "text": "Listed under Vacuum Packing Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "vacuum-packaging-machine-dz-260",
+   "range": "vacuum-packing-machine",
+   "name": "Vacuum Packaging Machine DZ-260",
+   "text": "Listed under Vacuum Packing Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "handy-capper-machine",
+   "range": "capping-machine",
+   "name": "Handy Capper Machine",
+   "text": "Listed under Capping Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "semi-auto-lug-capping-machine",
+   "range": "capping-machine",
+   "name": "Semi Auto Lug Capping Machine",
+   "text": "Listed under Capping Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "handheld-induction-sealer",
+   "range": "induction-sealing-wads-and-epe-liners",
+   "name": "Handheld Induction Sealer",
+   "text": "Listed under Induction Sealing Wads And EPE Liners. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "packaging-machines-repair-service",
+   "range": "packaging-machines-repair-service",
+   "name": "Packaging Machines Repair Service",
+   "text": "Listed under Packaging Machines Repair Service. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "hydraulic-hand-pallet-truck-hpt",
+   "range": "pallet-machines",
+   "name": "Hydraulic Hand Pallet Truck HPT",
+   "text": "Listed under Pallet Machines. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "sachet-pouch-packing-machine",
+   "range": "packaging-machine",
+   "name": "Sachet Pouch Packing Machine",
+   "text": "Listed under Packaging Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "ultrasonic-tubes-sealing-machine-ultrasonic-sewing-machine",
+   "range": "ultrasonic-sewing-machine",
+   "name": "Ultrasonic Tubes Sealing Machine",
+   "text": "Listed under Ultrasonic Sewing Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "vacuum-packing-machine",
+   "range": "packing-machine",
+   "name": "Vacuum Packing Machine",
+   "text": "Listed under Packing Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "zero-hold-up-filter-press",
+   "range": "zero-hold-up-filter-press",
+   "name": "Zero Hold Up Filter Press",
+   "text": "Listed under Zero Hold Up Filter Press. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "manual-capsule-filling-machine",
+   "range": "manual-capsule-filling-machine",
+   "name": "Manual Capsule Filling Machine",
+   "text": "Listed under Manual Capsule Filling Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "manual-100-hole-capsule-filling-machine",
+   "range": "manual-capsule-filling-machine",
+   "name": "Manual 100 Hole Capsule Filling Machine",
+   "text": "Listed under Manual Capsule Filling Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "manual-300-hole-capsule-filling-machine",
+   "range": "manual-capsule-filling-machine",
+   "name": "Manual 300 Hole Capsule Filling Machine",
+   "text": "Listed under Manual Capsule Filling Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "300-holes-manual-ss-capsule-filling-machine-for-capsule-size-400mg-1500mg",
+   "range": "capsule-0-00-000",
+   "name": "300 Holes Manual SS Capsule Filling Machine - For Capsule Size (400mg-1500mg)",
+   "text": "Listed under Capsule 0,00,000. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "manual-tube-crimping-and-sealing-machine",
+   "range": "tube-filling-machine",
+   "name": "Manual Tube Crimping And Sealing Machine",
+   "text": "Listed under Tube Filling Machine. Ask us for specifications and price.",
+   "specs": []
+  },
+  {
+   "id": "thermal-transfer-overprinter-coding-machine",
+   "range": "thermal-printer",
+   "name": "Thermal Transfer Overprinter Coding Machine",
+   "text": "Listed under Thermal Printer. Ask us for specifications and price.",
    "specs": []
   }
  ],
  "industries": [
   [
    "Pharmaceutical",
-   "Capsule filling, blending and coding"
+   "Capsule filling, sealing and coding"
   ],
   [
    "Food & Beverage",
-   "Liquid and paste filling, mixing and sealing"
+   "Filling, pouch sealing and vacuum packing"
   ],
   [
    "Chemical",
-   "Blending, stirring and filtration"
+   "Filling and filtration"
   ],
   [
    "Cosmetics",
-   "Tube filling, sealing and labelling"
+   "Tube sealing, filling and labelling"
   ],
   [
    "FMCG",
-   "Batch, date and MRP coding"
+   "Batch coding and shrink wrapping"
   ],
   [
    "Dairy",
