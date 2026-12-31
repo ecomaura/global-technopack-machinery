@@ -1767,17 +1767,144 @@
    "id": "shrink-wrapping-machine",
    "range": "wrapping-machine",
    "name": "Shrink Wrapping Machine",
-   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620629974/XJ/UL/XO/120019630/shrink-wrapping-machine-500x500.png"
+   "text": "Automatic L sealer with shrink tunnel.",
+   "specs": [
+    [
+     "Machine Type",
+     "L Sealer With Tunnel"
+    ],
+    [
+     "Automation Grade",
+     "Automatic"
+    ],
+    [
+     "Packaging Speed",
+     "10–20 packs/min"
+    ],
+    [
+     "Production Capacity",
+     "30 BPM (30 PPM)"
+    ],
+    [
+     "Max Pack Size",
+     "600×500×300 mm"
+    ],
+    [
+     "Application",
+     "Paper Plates, Consumer Goods, Cosmetics, PET Bottles, Books and Stationery, Food and Beverages, Box/Carton Packing, Pharmaceuticals, Industrial Products, Electronics, Water Bottles"
+    ],
+    [
+     "Film Material",
+     "PVC, Polyolefin"
+    ],
+    [
+     "Phase",
+     "Three Phase"
+    ],
+    [
+     "Tunnel Length",
+     "1000 mm"
+    ],
+    [
+     "Power Consumption",
+     "7.5 kW (10 HP)"
+    ],
+    [
+     "Film Type",
+     "BOPP, POF (Polyolefin), PP (Polypropylene), PVC, LDPE, PE (Polyethylene)"
+    ],
+    [
+     "Packaging Machine Material",
+     "Mild Steel (MS)"
+    ],
+    [
+     "Heating Type",
+     "Electric"
+    ],
+    [
+     "Features",
+     "Automatic Cutting, Heavy Duty, Group Packing"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620629974/XJ/UL/XO/120019630/shrink-wrapping-machine-1000x1000.png",
+   "price": "₹2,50,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/6/620629974/XJ/UL/XO/120019630/shrink-wrapping-machine-1000x1000.png",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642193476/XQ/YI/DY/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642193819/HT/CZ/WU/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/9/642193816/FA/WM/UO/120019630/product.jpg"
+   ]
   },
   {
    "id": "automatic-shrink-wrapping-and-packaging-machine",
    "range": "wrapping-machine",
    "name": "Automatic Shrink Wrapping And Packaging Machine",
-   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661693048/NO/FF/OY/120019630/automatic-shrink-wrapping-and-packaging-machine-500x500.jpg"
+   "text": "Sleeve wrapper with heat tunnel.",
+   "specs": [
+    [
+     "Machine Type",
+     "Sleeve Wrapper"
+    ],
+    [
+     "Production Capacity",
+     "31-40 pcs/min (31-40 BPM)"
+    ],
+    [
+     "Application",
+     "Industrial Parts, Boxes / Cartons, Books / Paper, Trays, Bottles, Jars / Cans, Pharma Products, FMCG Products"
+    ],
+    [
+     "Packaging Speed",
+     "Up to 30 packs/min"
+    ],
+    [
+     "Material Compatibility",
+     "PP (Polypropylene), PVC, PE (Polyethylene), LDPE, POF (Polyolefin)"
+    ],
+    [
+     "Tunnel Size",
+     "800x450 mm (WxH)"
+    ],
+    [
+     "Voltage",
+     "380V (3 Phase)"
+    ],
+    [
+     "Phase",
+     "Three Phase"
+    ],
+    [
+     "Power Consumption",
+     "4.1 to 8 kW"
+    ],
+    [
+     "Control Type",
+     "Microprocessor"
+    ],
+    [
+     "Film Material",
+     "LDPE, POF, PE, PVC, PP"
+    ],
+    [
+     "Features",
+     "Alarm Device, Safety Protection Cover, Automatic Feeding, Isolated Perforating Rod"
+    ],
+    [
+     "Automation Grade",
+     "Semi-Automatic"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/SELLER/Default/2026/11/661693048/NO/FF/OY/120019630/automatic-shrink-wrapping-and-packaging-machine-1000x1000.jpg",
+   "price": "₹2,75,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661693048/NO/FF/OY/120019630/automatic-shrink-wrapping-and-packaging-machine-1000x1000.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661693049/JX/DZ/NK/120019630/automatic-shrink-wrapping-and-packaging-machine.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2026/11/661693050/KL/MB/ZE/120019630/automatic-shrink-wrapping-and-packaging-machine.webp",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/630425706/TV/IJ/NC/120019630/prod-20260730-1753331904005840014914331-jpg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/630425509/OP/CU/WP/120019630/prod-20260730-1753123507897984416265206-jpg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/630425708/ER/GT/FZ/120019630/prod-20260730-1753338866467281606218595-jpg.jpg"
+   ],
+   "about": "Industrial shrink wrapping machine with integrated film feeding and a heat tunnel, for secure, tamper-evident packs."
   },
   {
    "id": "flow-wrapping-machine",
@@ -1791,9 +1918,61 @@
    "id": "stretch-wrapping-machine",
    "range": "wrapping-machine",
    "name": "Stretch Wrapping Machine",
-   "text": "Listed under Wrapping Machine. Ask us for specifications and price.",
-   "specs": [],
-   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648820/FF/MT/XW/120019630/product-jpeg-500x500.jpg"
+   "text": "Turntable stretch wrapper for pallets, cartons and coils.",
+   "specs": [
+    [
+     "Machine Type",
+     "Turntable Type"
+    ],
+    [
+     "Automation Grade",
+     "Semi Automatic"
+    ],
+    [
+     "Load Capacity",
+     "200 kg"
+    ],
+    [
+     "Application",
+     "Bag Wrapping, Carton Wrapping, Pallet Wrapping, Coil Wrapping, Box Wrapping"
+    ],
+    [
+     "Film Material",
+     "PE Film, LLDPE Film"
+    ],
+    [
+     "Power Supply",
+     "380 V Three Phase"
+    ],
+    [
+     "Film Width",
+     "500 mm"
+    ],
+    [
+     "Wrapping Height",
+     "1500 mm"
+    ],
+    [
+     "Turntable Diameter",
+     "1500 mm"
+    ],
+    [
+     "Turntable Speed",
+     "3–12 rpm"
+    ]
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648820/FF/MT/XW/120019630/product-jpeg-1000x1000.jpg",
+   "price": "₹68,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648820/FF/MT/XW/120019630/product-jpeg-1000x1000.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648824/RB/TW/MY/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648821/DC/HA/ZI/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648823/IR/QL/BE/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648822/WE/FZ/CP/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648825/JI/AY/WG/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648827/RQ/XF/VR/120019630/product.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/625648826/TL/CX/VM/120019630/product.jpg"
+   ]
   },
   {
    "id": "handheld-inkjet-coding-machine",
@@ -2485,6 +2664,179 @@
    ],
    "price": "₹10,000 / Unit",
    "image": "https://5.imimg.com/data5/SELLER/Default/2026/6/620626362/IA/SM/SX/120019630/continuous-band-sealer-machine-1000x1000.jpg"
+  },
+  {
+   "id": "hualian-hw-450e-cling-film-tray-wrapping-sealer",
+   "range": "wrapping-machine",
+   "name": "Hualian HW-450E Cling Film Tray Wrapping Sealer",
+   "text": "Cling film tray wrapping sealer for food packaging.",
+   "specs": [
+    [
+     "Machine Type",
+     "Flow Wrap"
+    ],
+    [
+     "Automation Grade",
+     "Manual"
+    ],
+    [
+     "Application",
+     "Confectionery, Food Products, Pallets, Cartons, Pharma Products, Bottles, Soap"
+    ],
+    [
+     "Film Type",
+     "Stretch Film"
+    ],
+    [
+     "Packaging Speed",
+     "Up To 20 packs/min"
+    ],
+    [
+     "Load Capacity",
+     "50-100 kg (0.05-0.1 Ton)"
+    ],
+    [
+     "Film Material",
+     "Stretch Film, Polyolefin"
+    ],
+    [
+     "Wrapping Speed",
+     "11-20 BPM"
+    ],
+    [
+     "Machine Orientation",
+     "Horizontal"
+    ],
+    [
+     "Body Material",
+     "Stainless Steel"
+    ],
+    [
+     "Model",
+     "1650"
+    ],
+    [
+     "Power Consumption",
+     "Up To 3 kW"
+    ],
+    [
+     "Control Type",
+     "Button Control"
+    ],
+    [
+     "Usage",
+     "Confectionery, Pharma Industry, FMCG, Food Industry, Logistics"
+    ]
+   ],
+   "price": "₹6,800 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628997078/BQ/KH/DK/120019630/prod-20260726-1838436672639318118498998-jpg-1000x1000.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628997269/WO/GC/OL/120019630/prod-20260726-1840163748654820424954615-jpg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628997353/QN/PS/NI/120019630/prod-20260726-184050196964343791445049-jpg.jpg"
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/628997078/BQ/KH/DK/120019630/prod-20260726-1838436672639318118498998-jpg-1000x1000.jpg",
+   "about": "Tray wrapping sealer for food packaging in commercial food service and retail."
+  },
+  {
+   "id": "gtp-fw-250-automatic-flow-wrap-machine",
+   "range": "wrapping-machine",
+   "name": "Global Technopack GTP-FW-250 Automatic Flow Wrap Machine",
+   "text": "Automatic horizontal flow wrapper with centre seal.",
+   "specs": [
+    [
+     "Application",
+     "Hardware Items, Soap, Stationery, Pharma Products, Confectionery, Food Products"
+    ],
+    [
+     "Packaging Speed",
+     "200–300 packs/min"
+    ],
+    [
+     "Automation Grade",
+     "Automatic"
+    ],
+    [
+     "Packaging Style",
+     "Center Seal"
+    ],
+    [
+     "Pack Width",
+     "100–200 mm"
+    ],
+    [
+     "Feeding System",
+     "Automatic"
+    ],
+    [
+     "Sealing Type",
+     "Center Seal"
+    ],
+    [
+     "Maximum Film Roll Width",
+     "340 mm"
+    ],
+    [
+     "Film Material",
+     "PVC, LDPE, Polyester, Laminated Film, PP, BOPP"
+    ],
+    [
+     "Product Length",
+     "279 mm (11 inch)"
+    ],
+    [
+     "Power Consumption",
+     "1–3 kW"
+    ],
+    [
+     "Max Film Reel Width",
+     "300 mm"
+    ],
+    [
+     "Product Width",
+     "127 mm (5 inch)"
+    ],
+    [
+     "Maximum Product Height",
+     "55 mm (2.2 inch)"
+    ],
+    [
+     "Packing Material",
+     "Aluminium Foil Laminate, PE Film, Laminated Film, BOPP"
+    ],
+    [
+     "Machine Orientation",
+     "Horizontal"
+    ],
+    [
+     "Control System",
+     "PLC with HMI"
+    ],
+    [
+     "Body Material",
+     "SS And MS"
+    ],
+    [
+     "Machine Body Material",
+     "Stainless Steel"
+    ],
+    [
+     "Machine Size",
+     "3533 x 810 x 1100 mm"
+    ],
+    [
+     "Machine Weight",
+     "380 kg"
+    ]
+   ],
+   "price": "₹3,10,000 / Piece",
+   "images": [
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628998461/RO/VE/MY/120019630/prod-20260726-18483857270158511439946-jpg-1000x1000.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628999031/BA/GE/UI/120019630/product-jpeg.jpg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628999434/IK/FT/LL/120019630/product-jpeg.jpeg",
+    "https://5.imimg.com/data5/ANDROID/Default/2026/7/628999413/HU/OH/AY/120019630/product-jpeg.jpeg"
+   ],
+   "image": "https://5.imimg.com/data5/ANDROID/Default/2026/7/628998461/RO/VE/MY/120019630/prod-20260726-18483857270158511439946-jpg-1000x1000.jpg",
+   "about": "Flow wrap machine with HMI touch screen and PID temperature control, for soaps, electronics and hardware using OPP, CPP or laminated films."
   }
  ],
  "industries": [
